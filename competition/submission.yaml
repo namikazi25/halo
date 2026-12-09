@@ -67,7 +67,7 @@ trajectories: []
 builds_on:
   - "thinkingmachines/Inkling-2-Mini"
   - "whitecircle/halo"
-writeup: ""
+writeup: "https://huggingface.co/spaces/namikazii25/the-tell"
 artifacts:
   - "the_tell/README.md"
   - "the_tell/scripts/eval_hf.py"
