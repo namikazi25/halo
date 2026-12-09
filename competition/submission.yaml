@@ -15,7 +15,7 @@ run:
   config: "the_tell/configs/inkling2-mini-stage2v2-rlvr-grpo.yaml"
   gpus: 1
   hardware: "H200"
-  minutes: 5
+  minutes: 8
 
 result:
   metric: "5-bot full-game win rate under shared 4,096-token cap (incl. 2 strictly unseen bots)"
@@ -55,14 +55,14 @@ finetune:
     - "modal: thinkingmachines/Inkling-2-Mini (Stage 1v2 on-policy rollouts scored by exact CPU POMDP solver in the_tell/tell/ev.py)"
   eval_command: "python the_tell/scripts/eval_hf.py --model thinkingmachines/Inkling-2-Mini --adapter namikazii25/inkling2-mini-the-tell-stage2v2-rlvr --games 10 --repeats 3 --seed-offset 0 --seed 42 --batch-size 150 --max-new-tokens 4096 --greedy --no-compile --bots bayesian probability honest skeptical bluffer"
   eval_data: "Deterministic Liar's Dice seeds 0..29 (150-game repro) and 0..149 (750-game benchmark), generated on-the-fly by the_tell/tell/game.py with zero external dataset dependency"
-  post: ""
+  post: "https://x.com/mirnafisshopnil/status/2130772267294433735"
 
 partner:
   used: "Modal (1x H200 GPUs and persistent Modal Volumes) ran Stage 1/1v2/2v2 Halo training, sharded on-policy rollout harvesting, full-game evaluations, 48-visit activation and 128-expert router extraction, 104-condition causal steering and fresh-deal validation, and the zero-token stock-Halo reproducibility check."
-  url: ""
+  url: "https://huggingface.co/spaces/namikazii25/the-tell"
   video: ""
 
-final_review: false
+final_review: true
 trajectories: []
 builds_on:
   - "thinkingmachines/Inkling-2-Mini"
@@ -81,7 +81,7 @@ artifacts:
   - "the_tell/docs/exp3_confirmatory_validation_plan.md"
 agents:
   - {name: "Antigravity", model: "Gemini"}
-notes: "Before final public submission: (1) commit all work-branch files in halo-private, (2) upload Stage 1v2 + Stage 2v2 datasets to namikazii25/the-tell-stage1v2-stage2v2-datasets, (3) publish the Hugging Face Space and X post, (4) flip HF model and dataset repos public, (5) verify clean-checkout zero-token evaluation on public assets, and (6) fill writeup, partner.url, finetune.post and set final_review: true."
+notes: "Clean-checkout zero-token stock-Halo verification on public assets (namikazi25/halo work + public namikazii25/inkling2-mini-the-tell-stage2v2-rlvr) reproduced 0.6600 (99/150, 0 cut-offs, 4.86 min eval / 7.14 min end-to-end) on 1x H200. Negative ablations (attention-only LoRA, Round-1 DPO/GRPO, Stage 2 Ep1 naive self-play RL) and confirmatory Pass-2 steering null results are reported candidly in the writeup."
 limitations: "Single domain (5v5 single-round Liar's Dice) and single model (Inkling-2-Mini). Tested additive Pass-2 residual steering showed no bidirectional control (non-additive, router-level, and direct message-gate interventions remain untested). On 750 paired games, Stage 2v2 vs. Stage 1v2 is +0.8 pp (McNemar p=0.705; unseen bots 69.3%->67.3%), so gains over Base reflect the full SFT+RLVR pipeline rather than RLVR alone. Head-to-head --vs-base completed 148/150 games (seeds 33 and 92 omitted by a 2-hour container timeout). Cross-checkpoint Pass-1 divergence (-14.0 pp, outside the preregistered Holm family) conflates RLVR updates, stacked adapter rank (r=16 vs. r=8), and checkpoint-fitted steering directions. The V2a matched-Euclidean-norm legality comparison (0.0%/0.7% vs. 99.3%/98.7%) is cross-split (9.0M vs. 9.2M deals) rather than paired on 9.2M. Under the shared 4,096-token cap, untuned Base averages 1,496 tok/move (~40 min for 150 games, 36 cut-offs) vs. 248 tok/move (4.85 min, 0 cut-offs) for Stage 2v2."
 
 extra:
