@@ -1,0 +1,62 @@
+# Stage 1v2 (Diverse Exact-Solver Strategic SFT — 8,000 positions):
+# Inkling-2-Mini Attention + Routed MoE Expert LoRA SFT (r=8) on 7,600 exact-solver
+# concise strategic Liar's Dice reasoning traces marginalized over a balanced 5-archetype
+# training league (35% bayesian, 20% probability, 15% honest, 20% bold, 10% pressure).
+# Strictly excludes Base, skeptical, and bluffer (100% unseen at test time).
+
+# --- Model ---
+model_name_or_path: thinkingmachines/Inkling-2-Mini
+pad_token: "<|endoftext|>"
+moe_balancing: none
+
+# --- LoRA (o_proj.linear + all 128 routed MoE experts) ---
+use_peft: true
+lora_r: 8
+lora_alpha: 16
+lora_dropout: 0.0
+lora_target_modules:
+  - o_proj.linear
+  - gate_up_proj
+  - down_proj
+
+# --- Dataset (7,600 train / 400 val diverse solver traces, seeds 7M..7.008M) ---
+dataset:
+  - /data/stage1v2_solver_sft_train.jsonl
+conversation_field: messages
+reasoning_effort_field: reasoning_effort
+train_on_completions_only: false
+test_size: 0.05
+dataset_num_proc: 4
+
+# --- Sequence & batching (~440 tok/row -> 4 x 440 = ~1.8k tok micro-batch on 1x H200) ---
+packing: false
+max_length: 1024
+per_device_train_batch_size: 4
+per_device_eval_batch_size: 4
+gradient_accumulation_steps: 8
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+
+# --- Optimizer & LR (7,220 train / 32 = ~226 steps/epoch x 2 epochs = ~452 steps, ~40-50 min) ---
+optim: adamw_torch_fused
+learning_rate: 1.0e-04
+lr_scheduler_type: cosine
+warmup_steps: 20
+weight_decay: 0.0
+max_grad_norm: 1.0
+num_train_epochs: 2.0
+seed: 42
+data_seed: 42
+
+# --- Checkpointing & logging ---
+output_dir: /outputs/runs/stage1v2-solver-sft
+save_strategy: epoch
+save_only_model: true
+eval_strategy: steps
+eval_steps: 75
+generate_eval_examples: false
+logging_steps: 5
+logging_first_step: true
+report_to: none
+dataloader_num_workers: 2

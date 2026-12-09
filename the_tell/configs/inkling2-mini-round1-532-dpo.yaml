@@ -1,0 +1,66 @@
+# Round 1B (532 Clean On-Policy HF Positions, Exact Belief-State Solver):
+# Inkling-2-Mini Attention + Routed MoE Expert LoRA DPO (`[sigmoid, sft]`) on 1x H200 (EP1).
+# Mixed attention+expert PEFT keeps implicit base reference (disable_adapter(), zero extra reference VRAM).
+
+# --- Model ---
+model_name_or_path: thinkingmachines/Inkling-2-Mini
+pad_token: "<|endoftext|>"
+moe_balancing: none
+
+# --- LoRA (o_proj.linear + all 128 routed MoE experts) ---
+use_peft: true
+lora_r: 8
+lora_alpha: 16
+lora_dropout: 0.0
+lora_target_modules:
+  - o_proj.linear
+  - gate_up_proj
+  - down_proj
+
+# --- Dataset (276 clean best-vs-worst pairs, spread >= 0.10, <= 5600 tok zero-truncation) ---
+dataset:
+  - /data/r1_532_dpo_train.jsonl
+reasoning_effort_field: reasoning_effort
+test_size: 0.05
+dataset_num_proc: 4
+
+# --- DPO objective (DPO contrast + gentle SFT anchor on chosen) ---
+beta: 0.05
+loss_type:
+  - sigmoid
+  - sft
+loss_weights:
+  - 1.0
+  - 0.2
+
+# --- Sequence & batching (1x H200, 141 GB) ---
+max_length: 6144
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 8
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+
+# --- Optimizer & LR (2 full epochs ~66 steps) ---
+optim: adamw_torch_fused
+learning_rate: 2.0e-05
+lr_scheduler_type: cosine
+warmup_steps: 6
+weight_decay: 0.0
+max_grad_norm: 1.0
+num_train_epochs: 2.0
+seed: 42
+data_seed: 42
+
+# --- Checkpointing & logging ---
+output_dir: /outputs/r1-532-expert-dpo
+save_strategy: epoch
+save_only_model: true
+eval_strategy: steps
+eval_steps: 20
+generate_eval_examples: false
+logging_steps: 1
+logging_first_step: true
+report_to: none
+dataloader_num_workers: 2

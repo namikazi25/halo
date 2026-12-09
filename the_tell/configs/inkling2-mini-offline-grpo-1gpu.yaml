@@ -21,6 +21,7 @@ lora_target_modules: '.*language_model\.layers\.\d+\.self_attn\.(q_proj|k_proj|v
 # --- Dataset (override via HF Hub dataset repo once uploaded) ---
 dataset:
   - /data/offline_grpo_train.jsonl
+reasoning_effort_field: reasoning_effort
 test_size: 0.05
 dataset_num_proc: 4
 remove_unused_columns: false
@@ -37,7 +38,7 @@ use_chunked_grpo_logprobs: true
 
 # --- Sequence & batching (1x H200, 141 GB) ---
 max_prompt_length: 512
-max_completion_length: 4096
+max_completion_length: 8192
 per_device_train_batch_size: 1
 per_device_eval_batch_size: 1
 gradient_accumulation_steps: 16
@@ -53,16 +54,18 @@ warmup_steps: 10
 weight_decay: 0.0
 max_grad_norm: 1.0
 num_train_epochs: 2.0
+max_steps: 180
 seed: 42
 data_seed: 42
 
 # --- Checkpointing & logging ---
-output_dir: /outputs/the-tell-offline-grpo
+output_dir: /outputs/r1-seeded-full
 save_strategy: steps
-save_steps: 25
+save_steps: 30
 save_only_model: true
 eval_strategy: steps
-eval_steps: 25
+eval_steps: 30
+generate_eval_examples: false
 logging_steps: 1
 logging_first_step: true
 report_to: none

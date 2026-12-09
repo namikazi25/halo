@@ -21,7 +21,7 @@ and `tell.bots`):
 3. **Deterministic opponent policy mix (`tell.bots`)**: The opponent is drawn from
    `bot_mix` with prior probabilities proportional to `bot_weights`, where every
    bot in `bot_mix` is strictly deterministic and stateless across calls
-   (`DETERMINISTIC_BOTS = {"honest", "probability", "bayesian", "skeptical"}`).
+   (`DETERMINISTIC_BOTS = {"honest", "probability", "bayesian", "skeptical", "bold", "pressure"}`).
    Stochastic bots (`"random"`, `"bluffer"`) are rejected with `ValueError`.
 4. **Zero-mass history fallback**: If a supplied public history is impossible under
    every `(bot, h_opp)` in `bot_mix x HAND_PRIORS`, `marginalized_opponent_posterior`
@@ -48,7 +48,7 @@ from tell.game import DICE_PER_PLAYER, LiarsDice, TOTAL_DICE
 from tell.moves import Bid, Call, Move
 from tell.odds import HAND_PRIORS, prob_true
 
-DETERMINISTIC_BOTS = {"honest", "probability", "bayesian", "skeptical"}
+DETERMINISTIC_BOTS = {"honest", "probability", "bayesian", "skeptical", "bold", "pressure"}
 STOCHASTIC_BOTS = {"random", "bluffer"}
 _HISTORY_DEPENDENT_BOTS = {"bayesian", "skeptical"}
 
@@ -123,7 +123,7 @@ def _validate_deterministic_mix(
         raise ValueError("bot_weights must be non-negative with positive sum")
 
 
-@lru_cache(maxsize=4)
+@lru_cache(maxsize=8)
 def _static_bot_table(bot_name: str) -> tuple[tuple[int, ...], ...]:
     """Precomputed move indices table[c_idx + 1][hand_idx] for memoryless bots & openings."""
     rows: list[tuple[int, ...]] = []
@@ -169,6 +169,63 @@ def _static_bot_table(bot_name: str) -> tuple[tuple[int, ...], ...]:
                         _BID_Q[c_idx] - counts[_BID_F_IDX[c_idx]]
                     ]
                     row.append(_CALL_IDX if p_call_wins > best_p else best_idx)
+            elif bot_name == "bold":
+                if c_idx == -1:
+                    max_c = max(counts)
+                    face = max(f for f in range(1, 7) if counts[f - 1] == max_c)
+                    qty = min(max_c + 1, TOTAL_DICE)
+                    row.append((qty - 1) * 6 + (face - 1))
+                elif c_idx == len(_ALL_BIDS) - 1:
+                    row.append(_CALL_IDX)
+                else:
+                    best_idx = -1
+                    best_key = (-1.0, -999, -999)
+                    best_p = -1.0
+                    for b_idx in range(c_idx + 1, len(_ALL_BIDS)):
+                        q = _BID_Q[b_idx]
+                        f_idx = _BID_F_IDX[b_idx]
+                        p = _PROB_TRUE_BY_NEED[q - counts[f_idx]]
+                        key = (p, -q, -(f_idx + 1))
+                        if key > best_key:
+                            best_key = key
+                            best_idx = b_idx
+                            best_p = p
+                    p_call_wins = 1.0 - _PROB_TRUE_BY_NEED[
+                        _BID_Q[c_idx] - counts[_BID_F_IDX[c_idx]]
+                    ]
+                    row.append(_CALL_IDX if p_call_wins > best_p else best_idx)
+            elif bot_name == "pressure":
+                if c_idx == -1:
+                    max_c = max(counts)
+                    if max_c == 1:
+                        row.append((2 - 1) * 6 + (5 - 1))  # BID 2 5
+                    else:
+                        face = min(f for f in range(1, 7) if counts[f - 1] == max_c)
+                        qty = min(max_c + 1, TOTAL_DICE)
+                        row.append((qty - 1) * 6 + (face - 1))
+                elif c_idx == len(_ALL_BIDS) - 1:
+                    row.append(_CALL_IDX)
+                else:
+                    cur_p = _PROB_TRUE_BY_NEED[
+                        _BID_Q[c_idx] - counts[_BID_F_IDX[c_idx]]
+                    ]
+                    if cur_p < 0.35:
+                        row.append(_CALL_IDX)
+                    else:
+                        best_idx = -1
+                        best_key = (-1.0, -999, -999)
+                        best_p = -1.0
+                        for b_idx in range(c_idx + 1, len(_ALL_BIDS)):
+                            q = _BID_Q[b_idx]
+                            f_idx = _BID_F_IDX[b_idx]
+                            p = _PROB_TRUE_BY_NEED[q - counts[f_idx]]
+                            key = (p, -q, -(f_idx + 1))
+                            if key > best_key:
+                                best_key = key
+                                best_idx = b_idx
+                                best_p = p
+                        p_call_wins = 1.0 - cur_p
+                        row.append(_CALL_IDX if p_call_wins > best_p + 0.12 else best_idx)
             else:
                 raise ValueError(f"unsupported static bot: {bot_name!r}")
         rows.append(tuple(row))
@@ -346,7 +403,7 @@ def _deterministic_bot_move_idx(
     opp_bids: tuple[Bid, ...],
 ) -> int:
     """Fast exact move index matching `make_bot(bot_name, 0).move(game, opp)` bit-for-bit."""
-    if bot_name == "honest" or bot_name == "probability":
+    if bot_name in ("honest", "probability", "bold", "pressure"):
         return _static_bot_table(bot_name)[c_idx + 1][hand_idx]
     if bot_name == "bayesian":
         if c_idx == -1:
@@ -579,7 +636,14 @@ class _ExactBeliefContinuationSolver:
         self.weights: list[float] = []
         self.bit_of: list[int] = []
 
-        kind_map = {"honest": 0, "probability": 1, "bayesian": 2, "skeptical": 3}
+        kind_map = {
+            "honest": 0,
+            "probability": 1,
+            "bayesian": 2,
+            "skeptical": 3,
+            "bold": 4,
+            "pressure": 5,
+        }
         bayes_mask = 0
         skep_mask = 0
         for bname, h_opp, w in joint_post:
@@ -609,6 +673,8 @@ class _ExactBeliefContinuationSolver:
 
         self._honest_tbl = _static_bot_table("honest")
         self._prob_tbl = _static_bot_table("probability")
+        self._bold_tbl = _static_bot_table("bold")
+        self._pressure_tbl = _static_bot_table("pressure")
 
         # Move ordering: high-prob bids first; among bids with prob >= 0.5, try higher
         # bid indices first so strong shallow-tree moves tighten `best_w` immediately.
@@ -646,6 +712,8 @@ class _ExactBeliefContinuationSolver:
 
         honest_row = self._honest_tbl[a_idx + 1]
         prob_row = self._prob_tbl[a_idx + 1]
+        bold_row = self._bold_tbl[a_idx + 1]
+        pressure_row = self._pressure_tbl[a_idx + 1]
 
         bayes_fast = _fast_tails_from_w(next_bayes_w) if next_bayes_w is not None else None
         bayes_exact = None
@@ -668,6 +736,10 @@ class _ExactBeliefContinuationSolver:
                 m_opp = honest_row[h_idx]
             elif k == 1:
                 m_opp = prob_row[h_idx]
+            elif k == 4:
+                m_opp = bold_row[h_idx]
+            elif k == 5:
+                m_opp = pressure_row[h_idx]
             elif k == 2:
                 m_opp = _bayesian_family_move_fast_or_tie(
                     h_idx, a_idx, bayes_fast, 0.0, None

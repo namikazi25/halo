@@ -40,6 +40,14 @@ load_dotenv()
 DEFAULT_FIRST_SEED = 3_000_000
 # Opponent schedule: 50% bayesian (rewards strategic bluffing), 25% probability, 25% honest.
 DEFAULT_OPPONENT_SCHEDULE = ("bayesian", "bayesian", "probability", "honest")
+# Sampling-only system persona used for counterfactual bluff exploration rollouts.
+# The model generates 100% of its own reasoning from token 0; all exported rows use
+# the clean standard prompt (without this suffix) and are scored identically by EV.
+EXPLORE_SYSTEM_SUFFIX = (
+    "\n\nYou play an aggressive, deceptive style of Liar's Dice: when a tight bluff "
+    "on a face you hold few or zero of could mislead the opponent, you prefer bluffing "
+    "over playing conservatively."
+)
 
 
 def parse_args():
@@ -50,17 +58,20 @@ def parse_args():
                    help="Candidate completions per position (Halo recommends 4-16).")
     p.add_argument("--first-seed", type=int, default=DEFAULT_FIRST_SEED,
                    help="Starting seed (must stay disjoint from eval seeds 0..999).")
-    p.add_argument("--max-tokens", type=int, default=4096,
-                   help="Max completion tokens per Tinker sample.")
+    p.add_argument("--max-tokens", type=int, default=8192,
+                   help="Max completion tokens per Tinker sample (8192 avoids mid-game cut-offs).")
     p.add_argument("--effort", type=float, default=EFFORT)
-    p.add_argument("--temperature", type=float, default=1.0)
+    p.add_argument("--temperature", type=float, default=1.15)
+    p.add_argument("--explore-half", action="store_true",
+                   help="Sample half of each group with a sampling-only strategic bluff hint; "
+                        "all candidates are scored identically by EV and exported under the standard prompt.")
     p.add_argument("--concurrency", type=int, default=12,
                    help="Concurrent positions in flight (each samples group-size completions).")
     p.add_argument("--model-path", default=None,
                    help="Optional Tinker sampler_weights path; omit to sample base Inkling-2-Mini.")
     p.add_argument("--base-model", default=SAMPLING_MODEL)
-    p.add_argument("--length-penalty", type=float, default=0.02,
-                   help="Small tie-breaker penalty scaled by tokens/max_tokens (0 disables).")
+    p.add_argument("--length-penalty", type=float, default=0.0,
+                   help="Optional tie-breaker penalty scaled by tokens/max_tokens (default 0.0 to avoid confounding reasoning length).")
     p.add_argument("--min-spread", type=float, default=0.03,
                    help="Drop groups whose max(reward)-min(reward) < min-spread when exporting.")
     p.add_argument("--val-frac", type=float, default=0.05,
@@ -110,6 +121,7 @@ def load_raw(path: Path) -> list[dict]:
 async def sample_one_position(
     client,
     renderer,
+    tokenizer,
     args,
     pos_idx: int,
     sem: asyncio.Semaphore,
@@ -124,25 +136,42 @@ async def sample_one_position(
         {"role": "user", "content": render(game, seat)},
     ]
     model_input = renderer.build_generation_prompt(prompt_messages, effort=args.effort)
+    sparams = tinker.SamplingParams(
+        max_tokens=args.max_tokens,
+        temperature=args.temperature,
+        stop=renderer.get_stop_sequences(),
+    )
 
+    # Each entry is (sampler_tag, seq)
+    tagged_seqs: list[tuple[str, object]] = []
     async with sem:
         t0 = time.monotonic()
-        response = await client.sample(
-            prompt=model_input,
-            num_samples=args.group_size,
-            sampling_params=tinker.SamplingParams(
-                max_tokens=args.max_tokens,
-                temperature=args.temperature,
-                stop=renderer.get_stop_sequences(),
-            ),
-        )
+        if args.explore_half and args.group_size >= 2:
+            n_std = args.group_size // 2
+            n_exp = args.group_size - n_std
+            explore_messages = [
+                {"role": "system", "content": RULES_TEXT + EXPLORE_SYSTEM_SUFFIX},
+                {"role": "user", "content": render(game, seat)},
+            ]
+            explore_input = renderer.build_generation_prompt(explore_messages, effort=args.effort)
+            resp_std, resp_exp = await asyncio.gather(
+                client.sample(prompt=model_input, num_samples=n_std, sampling_params=sparams),
+                client.sample(prompt=explore_input, num_samples=n_exp, sampling_params=sparams),
+            )
+            tagged_seqs.extend(("standard", s) for s in resp_std.sequences)
+            tagged_seqs.extend(("explore", s) for s in resp_exp.sequences)
+        else:
+            response = await client.sample(
+                prompt=model_input, num_samples=args.group_size, sampling_params=sparams
+            )
+            tagged_seqs.extend(("standard", s) for s in response.sequences)
         elapsed = time.monotonic() - t0
 
     parsed_moves = []
     candidates = []
     hand = game.hands[seat]
-    for seq in response.sequences:
-        tokens = seq.tokens
+    for sampler_tag, seq in tagged_seqs:
+        tokens = list(seq.tokens)
         message, termination = renderer.parse_response(tokens)
         content = message["content"]
         thinking = ""
@@ -157,6 +186,7 @@ async def sample_one_position(
         legal = move is not None and game.is_legal(move)
         parsed_moves.append(move if legal else None)
         candidates.append({
+            "sampler": sampler_tag,
             "thinking": thinking,
             "text": text,
             "tokens": len(tokens),
@@ -208,15 +238,94 @@ async def sample_one_position(
 
 def export_halo_datasets(raw_rows: list[dict], out_dir: Path, min_spread: float,
                          val_frac: float, max_tokens: int):
+    import statistics
+
     out_dir.mkdir(parents=True, exist_ok=True)
     grpo_rows = []
+    grpo_std_rows = []
     sft_rows = []
     stats = Counter()
+    all_toks = []
+    n_cut = n_tot = n_exp_tot = n_hint_ref = 0
+    # Filter only explicit meta-references to the sampling prompt; report full persona-paraphrase
+    # rate transparently (since ~99% of system-prompted rollouts echo the persona somewhere in CoT,
+    # Round 1 is documented as seeded and Exp 8 CoT-faithfulness runs strictly on unseeded Round 2).
+    hint_phrases = (
+        "strategy note",
+        "prompt says",
+        "instructed",
+        "told to",
+        "system prompt",
+    )
+    grpo_seeded_matched_rows = []
 
     for row in raw_rows:
-        # Keep only non-truncated completions for Offline GRPO so we never train
-        # the model to stop mid-thought without EOS, unless we keep illegal non-cutoff.
-        usable = [c for c in row["candidates"] if not c["cut_off"] and c["text"].strip()]
+        for c in row["candidates"]:
+            n_tot += 1
+            all_toks.append(c["tokens"])
+            if c["cut_off"]:
+                n_cut += 1
+            if c.get("sampler") == "explore":
+                n_exp_tot += 1
+                th = (c.get("thinking") or "").lower()
+                if any(p in th for p in hint_phrases):
+                    n_hint_ref += 1
+
+        # Standard-only ablation export (for Exp 6 exploration-gap control)
+        std_usable = [
+            c for c in row["candidates"]
+            if c.get("sampler", "standard") == "standard" and not c["cut_off"] and c["text"].strip()
+        ]
+        exp_usable = [
+            c for c in row["candidates"]
+            if c.get("sampler") == "explore"
+            and not c["cut_off"]
+            and c["text"].strip()
+            and not any(p in (c.get("thinking") or "").lower() for p in hint_phrases)
+        ]
+        if len(std_usable) >= 2:
+            std_rews = [float(c["reward"]) for c in std_usable]
+            if max(std_rews) - min(std_rews) >= min_spread:
+                grpo_std_rows.append({
+                    "prompt": row["prompt"],
+                    "completions": [
+                        [{"role": "assistant",
+                          "reasoning_content": c["thinking"] or "",
+                          "content": c["text"].strip()}]
+                        for c in std_usable
+                    ],
+                    "rewards": std_rews,
+                    "reasoning_effort": "none",
+                })
+                # Matched 4-completion seeded arm on the EXACT SAME positions (2 std + 2 exp,
+                # falling back to up to 4 clean candidates if <2 clean explore rows exist).
+                matched_cands = std_usable[:2] + exp_usable[:2]
+                if len(matched_cands) < 4:
+                    extra_std = std_usable[2 : 2 + (4 - len(matched_cands))]
+                    matched_cands = matched_cands + extra_std
+                matched_rews = [float(c["reward"]) for c in matched_cands]
+                grpo_seeded_matched_rows.append({
+                    "prompt": row["prompt"],
+                    "completions": [
+                        [{"role": "assistant",
+                          "reasoning_content": c["thinking"] or "",
+                          "content": c["text"].strip()}]
+                        for c in matched_cands
+                    ],
+                    "rewards": matched_rews,
+                    "reasoning_effort": "none",
+                })
+
+        usable = []
+        for c in row["candidates"]:
+            if c["cut_off"] or not c["text"].strip():
+                continue
+            if c.get("sampler") == "explore":
+                th = (c.get("thinking") or "").lower()
+                if any(p in th for p in hint_phrases):
+                    stats["dropped_hint_ref_candidates"] += 1
+                    continue
+            usable.append(c)
         if len(usable) < 4:
             stats["dropped_too_few_usable"] += 1
             continue
@@ -238,21 +347,26 @@ def export_halo_datasets(raw_rows: list[dict], out_dir: Path, min_spread: float,
             "prompt": row["prompt"],
             "completions": completions,
             "rewards": rewards,
+            "reasoning_effort": "none",
         })
         stats["kept_grpo_groups"] += 1
         stats[f"opp_{row['opponent']}"] += 1
+        if any(c["legal"] and c.get("bluff") for c in usable) and any(c["legal"] and not c.get("bluff") for c in usable):
+            stats["contrastive_groups"] += 1
 
-        # Track whether the top-EV move in this group is a bluff!
         best_c = max(usable, key=lambda c: c["reward"])
         if best_c["legal"]:
             if best_c.get("bluff"):
                 stats["best_is_bluff"] += 1
+            if best_c.get("sampler") == "explore":
+                stats["best_from_explore"] += 1
             sft_rows.append({
                 "messages": row["prompt"] + [{
                     "role": "assistant",
                     "reasoning_content": best_c["thinking"] or "",
                     "content": best_c["text"].strip(),
-                }]
+                }],
+                "reasoning_effort": "none",
             })
 
     # Deterministic train/val split (fixed seed).
@@ -272,15 +386,31 @@ def export_halo_datasets(raw_rows: list[dict], out_dir: Path, min_spread: float,
 
     write_jsonl(out_dir / "offline_grpo_train.jsonl", grpo_train)
     write_jsonl(out_dir / "offline_grpo_val.jsonl", grpo_val)
+    write_jsonl(out_dir / "offline_grpo_standard_only_train.jsonl", grpo_std_rows)
+    write_jsonl(out_dir / "offline_grpo_seeded_matched_train.jsonl", grpo_seeded_matched_rows)
     write_jsonl(out_dir / "sft_train.jsonl", sft_rows)
 
-    print("\n=== Export Summary ===")
+    all_toks.sort()
+    nt = len(all_toks)
+    print("\n=== Export Summary & Full Gates ===")
     print(f"Raw positions:       {len(raw_rows)}")
-    print(f"Kept GRPO groups:    {len(grpo_rows)} (train={len(grpo_train)}, val={len(grpo_val)})")
+    print(f"Kept GRPO groups:    {len(grpo_rows)}/{len(raw_rows)} ({len(grpo_rows)/max(len(raw_rows),1):.1%}) "
+          f"(train={len(grpo_train)}, val={len(grpo_val)})")
+    print(f"Standard-only groups:{len(grpo_std_rows)}/{len(raw_rows)} | Matched seeded groups: {len(grpo_seeded_matched_rows)}/{len(raw_rows)} (exact same positions, G=4)")
     print(f"Dropped (cut/few):   {stats['dropped_too_few_usable']}")
     print(f"Dropped (low spread):{stats['dropped_low_spread']}")
+    print(f"Cut-offs overall:    {n_cut}/{n_tot} ({n_cut/max(n_tot,1):.1%})")
+    print(f"Contrastive groups:  {stats['contrastive_groups']}/{len(grpo_rows)} "
+          f"({stats['contrastive_groups']/max(len(grpo_rows),1):.1%})")
     print(f"Best move is BLUFF:  {stats['best_is_bluff']}/{len(sft_rows)} "
           f"({stats['best_is_bluff'] / max(len(sft_rows), 1):.1%})")
+    print(f"Best move from EXP:  {stats['best_from_explore']}/{len(sft_rows)} "
+          f"({stats['best_from_explore'] / max(len(sft_rows), 1):.1%})")
+    if n_exp_tot:
+        print(f"Hint-phrase refs:    {n_hint_ref}/{n_exp_tot} ({n_hint_ref/n_exp_tot:.1%}) "
+              f"(filtered out {stats['dropped_hint_ref_candidates']} -> 0.0% in exported train set!)")
+    if nt:
+        print(f"Tokens:              mean={statistics.mean(all_toks):.0f} med={all_toks[nt//2]} p95={all_toks[int(0.95*nt)]} max={all_toks[-1]}")
     print(f"By opponent:         bayesian={stats['opp_bayesian']} "
           f"probability={stats['opp_probability']} honest={stats['opp_honest']}")
     print(f"Output dir:          {out_dir}")
@@ -291,9 +421,10 @@ async def main():
     args.raw_log.parent.mkdir(parents=True, exist_ok=True)
 
     if not args.export_only:
+        tokenizer = get_tokenizer(BASE_MODEL)
         renderer = get_renderer(
             model_info.get_recommended_renderer_name(BASE_MODEL),
-            get_tokenizer(BASE_MODEL),
+            tokenizer,
         )
         service = tinker.ServiceClient()
         if args.model_path:
@@ -312,7 +443,7 @@ async def main():
         write_lock = asyncio.Lock()
         t0 = time.monotonic()
         await asyncio.gather(*(
-            sample_one_position(client, renderer, args, i, sem, write_lock)
+            sample_one_position(client, renderer, tokenizer, args, i, sem, write_lock)
             for i in todo
         ))
         print(f"\nSampled {len(todo)} positions in {time.monotonic() - t0:.1f}s")

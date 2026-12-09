@@ -1,0 +1,60 @@
+# Inkling-2-Mini — Matched Exploration-Gap Ablation Arm B: SEEDED-MATCHED (same 199 positions x G=4).
+# Identical hyperparameters, positions, group size (G=4: 2 std + 2 exp), and optimizer steps (100) as standard-only.
+
+model_name_or_path: thinkingmachines/Inkling-2-Mini
+pad_token: "<|endoftext|>"
+moe_balancing: none
+
+use_peft: true
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.0
+lora_target_modules: '.*language_model\.layers\.\d+\.self_attn\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\.linear'
+
+dataset:
+  - /data/offline_grpo_seeded_matched_train.jsonl
+reasoning_effort_field: reasoning_effort
+test_size: 0.05
+dataset_num_proc: 4
+remove_unused_columns: false
+
+loss_type: grpo
+advantage_method: quantile_norm
+best_completion_emphasis: 1.5
+drop_degenerate_groups: true
+kl_beta: 0.05
+min_log_prob: -3.0
+initial_min_log_prob: -0.5
+use_chunked_grpo_logprobs: true
+
+max_prompt_length: 512
+max_completion_length: 8192
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 16
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+
+optim: adamw_torch_fused
+learning_rate: 2.0e-05
+lr_scheduler_type: cosine
+warmup_steps: 10
+weight_decay: 0.0
+max_grad_norm: 1.0
+num_train_epochs: 3.0
+max_steps: 100
+seed: 42
+data_seed: 42
+
+output_dir: /outputs/r1-seeded-matched
+save_strategy: steps
+save_steps: 50
+save_only_model: true
+eval_strategy: steps
+eval_steps: 50
+generate_eval_examples: false
+logging_steps: 1
+logging_first_step: true
+report_to: none
+dataloader_num_workers: 2

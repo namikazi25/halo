@@ -1,0 +1,75 @@
+# Stage 2v2 (Verifier-Scored On-Policy RLVR / GRPO from Stage 1v2):
+# Starts from Stage 1v2 SFT merged into /tmp/stage1v2_merged so:
+#   1. Initial policy = exact Stage 1v2 SFT (64.4% 5-bot, 81.3% unseen skeptical, 69.1% vs Base)
+#   2. KL reference (PEFT disable_adapter) = exact Stage 1v2 SFT
+# Trains fresh r=8 Attention + Routed MoE Expert LoRA with SPIRAL-inspired safe RL settings:
+#   - Zero-variance exact 5-archetype POMDP verifier rewards (aligned with Stage 1v2's own CoT)
+#   - Balanced league weighted toward gaps (40% bayesian, 25% honest, 15% prob, 15% bold, 5% pressure)
+#   - Tight KL anchor (0.05), gentle LR (1.5e-5), larger effective batch (64) to prevent CoT decoupling
+
+# --- Model (merged Stage 1v2 SFT on local container NVMe) ---
+model_name_or_path: /tmp/stage1v2_merged
+pad_token: "<|endoftext|>"
+moe_balancing: none
+
+# --- Fresh Stage 2v2 LoRA (r=8 alpha=16 -> bit-exact stackable with Stage 1v2 to r=16 alpha=32) ---
+use_peft: true
+lora_r: 8
+lora_alpha: 16
+lora_dropout: 0.0
+lora_target_modules:
+  - o_proj.linear
+  - gate_up_proj
+  - down_proj
+
+# --- Dataset (built on container directly from 1,000-position exact-verifier RLVR shards) ---
+dataset:
+  - /tmp/stage2v2_rlvr_grpo_train.jsonl
+reasoning_effort_field: reasoning_effort
+test_size: 0.05
+dataset_num_proc: 4
+remove_unused_columns: false
+
+# --- Offline GRPO objective (`reinforce` + linear `z_norm` + strong KL anchor 0.05) ---
+loss_type: grpo
+policy_gradient_formulation: reinforce
+advantage_method: z_norm
+best_completion_emphasis: 0.0
+drop_degenerate_groups: true
+kl_beta: 0.05
+min_log_prob: -3.0
+initial_min_log_prob: -0.5
+use_chunked_grpo_logprobs: true
+
+# --- Sequence & batching (~266 tok completions -> effective batch 64 on 1x H200) ---
+max_prompt_length: 512
+max_completion_length: 768
+per_device_train_batch_size: 4
+per_device_eval_batch_size: 4
+gradient_accumulation_steps: 16
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+
+# --- Optimizer & LR (~5,200 train rows / 64 = ~82 steps/epoch x 2 epochs = ~164 steps, ~28-32 min) ---
+optim: adamw_torch_fused
+learning_rate: 1.5e-05
+lr_scheduler_type: cosine
+warmup_steps: 10
+weight_decay: 0.0
+max_grad_norm: 1.0
+num_train_epochs: 2.0
+seed: 42
+data_seed: 42
+
+# --- Checkpointing & logging ---
+output_dir: /outputs/runs/stage2v2-rlvr-grpo
+save_strategy: epoch
+save_only_model: true
+eval_strategy: steps
+eval_steps: 41
+generate_eval_examples: false
+logging_steps: 2
+logging_first_step: true
+report_to: none
+dataloader_num_workers: 2

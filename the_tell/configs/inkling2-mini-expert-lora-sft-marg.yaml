@@ -1,0 +1,60 @@
+# Phase 1b Arm A (Capacity Gate): Inkling-2-Mini Attention + Routed MoE Expert LoRA SFT
+# on Opponent-Marginalized Bayes-EV Round 1 top-EV moves (1x H200, EP1).
+# Scales trainable capacity ~36x vs attention-only (r=8 across 128 routed experts x 24 layers + o_proj.linear).
+
+# --- Model ---
+model_name_or_path: thinkingmachines/Inkling-2-Mini
+pad_token: "<|endoftext|>"
+moe_balancing: none
+
+# --- LoRA (o_proj.linear + all 128 routed MoE experts, Halo official Inkling-2 expert target list) ---
+use_peft: true
+lora_r: 8
+lora_alpha: 16
+lora_dropout: 0.0
+lora_target_modules:
+  - o_proj.linear
+  - gate_up_proj
+  - down_proj
+
+# --- Dataset (opponent-marginalized top-EV completions) ---
+dataset:
+  - /data/sft_marg_train.jsonl
+conversation_field: messages
+reasoning_effort_field: reasoning_effort
+train_on_completions_only: false
+test_size: 0.05
+dataset_num_proc: 4
+
+# --- Sequence (319 rows x 3 epochs / grad_accum 8 = ~114 clean steps) ---
+packing: false
+max_length: 8192
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 8
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+
+# --- Optimizer & LR ---
+optim: adamw_torch_fused
+learning_rate: 1.0e-04
+lr_scheduler_type: cosine
+warmup_steps: 10
+weight_decay: 0.0
+max_grad_norm: 1.0
+num_train_epochs: 3.0
+seed: 42
+data_seed: 42
+
+# --- Checkpointing & logging ---
+output_dir: /outputs/r1-expert-sft-marg
+save_strategy: epoch
+save_only_model: true
+eval_strategy: steps
+eval_steps: 30
+generate_eval_examples: false
+logging_steps: 1
+logging_first_step: true
+report_to: none
+dataloader_num_workers: 2

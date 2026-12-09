@@ -1,0 +1,73 @@
+# Stage 2 (Self-Play + Diverse Full-Game RL):
+# Starts from Stage 1 Solver-Guided SFT merged into /tmp/stage1_merged so:
+#   1. Initial policy = exact Stage 1 SFT (~250 tok concise strategic reasoning)
+#   2. KL reference (PEFT disable_adapter) = exact Stage 1 SFT (NOT untuned Base!)
+# Trains fresh r=8 Attention + Routed MoE Expert LoRA with Halo Offline GRPO (`reinforce`, `z_norm`)
+# on real multi-turn full-game win-rate rollouts (50% self-play, 25% BoldOpenerBot, 25% seen bots).
+
+# --- Model (merged Stage 1 SFT on local container NVMe) ---
+model_name_or_path: /tmp/stage1_merged
+pad_token: "<|endoftext|>"
+moe_balancing: none
+
+# --- Fresh Stage 2 LoRA (o_proj.linear + all 128 routed MoE experts, r=8 alpha=16 -> stackable to r=16!) ---
+use_peft: true
+lora_r: 8
+lora_alpha: 16
+lora_dropout: 0.0
+lora_target_modules:
+  - o_proj.linear
+  - gate_up_proj
+  - down_proj
+
+# --- Dataset (Stage 2 on-policy full-game self-play + diverse opponent rollouts) ---
+dataset:
+  - /data/stage2_selfplay_grpo_train.jsonl
+reasoning_effort_field: reasoning_effort
+test_size: 0.05
+dataset_num_proc: 4
+remove_unused_columns: false
+
+# --- Offline GRPO objective (`reinforce` + linear `z_norm` for true full-game win rates) ---
+loss_type: grpo
+policy_gradient_formulation: reinforce
+advantage_method: z_norm
+best_completion_emphasis: 0.0
+drop_degenerate_groups: true
+kl_beta: 0.02
+min_log_prob: -3.0
+initial_min_log_prob: -0.5
+use_chunked_grpo_logprobs: true
+
+# --- Sequence & batching (~255 tok completions -> 4 x 768 fits comfortably on 1x H200!) ---
+max_prompt_length: 512
+max_completion_length: 768
+per_device_train_batch_size: 4
+per_device_eval_batch_size: 4
+gradient_accumulation_steps: 8
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+
+# --- Optimizer & LR (2 full epochs on ~454 train groups x 8 = ~3,630 rows / 32 = ~226 steps, ~15-20 min) ---
+optim: adamw_torch_fused
+learning_rate: 5.0e-05
+lr_scheduler_type: cosine
+warmup_steps: 15
+weight_decay: 0.0
+max_grad_norm: 1.0
+num_train_epochs: 2.0
+seed: 42
+data_seed: 42
+
+# --- Checkpointing & logging ---
+output_dir: /outputs/stage2-selfplay-grpo-delta
+save_strategy: epoch
+save_only_model: true
+eval_strategy: steps
+eval_steps: 60
+generate_eval_examples: false
+logging_steps: 2
+logging_first_step: true
+report_to: none
+dataloader_num_workers: 2

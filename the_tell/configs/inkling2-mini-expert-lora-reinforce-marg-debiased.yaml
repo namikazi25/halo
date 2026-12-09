@@ -1,0 +1,74 @@
+# Phase 1b Arm C (Debiased Off-Policy Grafting): Inkling-2-Mini Attention + Routed MoE Expert LoRA
+# Offline GRPO (`reinforce`) on Opponent-Marginalized Bayes-EV groups where off-policy `explore`
+# candidates are grafted ONLY on positions where exploration discovers a higher-EV bluff (honest-optimal
+# positions keep 100% pure on-policy standard rollouts, eliminating the 409 losing forced bluffs that
+# flipped BLUFF advantage to -0.084 -> now BLUFF +0.092, HONEST +0.042, CALL -0.183).
+
+# --- Model ---
+model_name_or_path: thinkingmachines/Inkling-2-Mini
+pad_token: "<|endoftext|>"
+moe_balancing: none
+
+# --- LoRA (o_proj.linear + all 128 routed MoE experts, identical to Arm B) ---
+use_peft: true
+lora_r: 8
+lora_alpha: 16
+lora_dropout: 0.0
+lora_target_modules:
+  - o_proj.linear
+  - gate_up_proj
+  - down_proj
+
+# --- Dataset (debiased opponent-marginalized Bayes-EV groups) ---
+dataset:
+  - /data/offline_grpo_marg_debiased_train.jsonl
+reasoning_effort_field: reasoning_effort
+test_size: 0.05
+dataset_num_proc: 4
+remove_unused_columns: false
+
+# --- Offline GRPO objective (`reinforce`, identical hyperparameters to Arm B) ---
+loss_type: grpo
+policy_gradient_formulation: reinforce
+advantage_method: quantile_norm
+best_completion_emphasis: 1.5
+drop_degenerate_groups: true
+kl_beta: 0.01
+min_log_prob: -3.0
+initial_min_log_prob: -0.5
+use_chunked_grpo_logprobs: true
+
+# --- Sequence & batching (1x H200, 141 GB) ---
+max_prompt_length: 512
+max_completion_length: 8192
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 16
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+
+# --- Optimizer & LR ---
+optim: adamw_torch_fused
+learning_rate: 1.0e-04
+lr_scheduler_type: cosine
+warmup_steps: 10
+weight_decay: 0.0
+max_grad_norm: 1.0
+num_train_epochs: 3.0
+max_steps: 120
+seed: 42
+data_seed: 42
+
+# --- Checkpointing & logging ---
+output_dir: /outputs/r1-expert-reinforce-marg-debiased
+save_strategy: steps
+save_steps: 40
+save_only_model: true
+eval_strategy: steps
+eval_steps: 30
+generate_eval_examples: false
+logging_steps: 1
+logging_first_step: true
+report_to: none
+dataloader_num_workers: 2

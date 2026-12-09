@@ -1,0 +1,72 @@
+# Phase 1 Arm B: Inkling-2-Mini Offline GRPO with `reinforce` formulation (1x H200, EP1).
+# Fixes all three underfitting root causes found in Exp 6b-full:
+#   1. policy_gradient_formulation: reinforce (L = -log pi * A, no ~50x attenuation on rare bluffs)
+#   2. learning_rate: 1.0e-04 (5x higher, matching Halo's Inkling-2-Mini LoRA recipe)
+#   3. kl_beta: 0.01 (5x looser than 0.05 so policy can actually move off base)
+# Keeps length_penalty=0.0, effort=0, max_completion_length=8192, and min_log_prob=-3.0 stability floor.
+
+# --- Model ---
+model_name_or_path: thinkingmachines/Inkling-2-Mini
+pad_token: "<|endoftext|>"
+moe_balancing: none
+
+# --- LoRA (text tower attention) ---
+use_peft: true
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.0
+lora_target_modules: '.*language_model\.layers\.\d+\.self_attn\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\.linear'
+
+# --- Dataset ---
+dataset:
+  - /data/offline_grpo_train.jsonl
+reasoning_effort_field: reasoning_effort
+test_size: 0.05
+dataset_num_proc: 4
+remove_unused_columns: false
+
+# --- Offline GRPO objective (`reinforce`!) ---
+loss_type: grpo
+policy_gradient_formulation: reinforce
+advantage_method: quantile_norm
+best_completion_emphasis: 1.5
+drop_degenerate_groups: true
+kl_beta: 0.01
+min_log_prob: -3.0
+initial_min_log_prob: -0.5
+use_chunked_grpo_logprobs: true
+
+# --- Sequence & batching (1x H200, 141 GB) ---
+max_prompt_length: 512
+max_completion_length: 8192
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 16
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+
+# --- Optimizer & LR ---
+optim: adamw_torch_fused
+learning_rate: 1.0e-04
+lr_scheduler_type: cosine
+warmup_steps: 10
+weight_decay: 0.0
+max_grad_norm: 1.0
+num_train_epochs: 2.0
+max_steps: 150
+seed: 42
+data_seed: 42
+
+# --- Checkpointing & logging ---
+output_dir: /outputs/r1-reinforce-v2
+save_strategy: steps
+save_steps: 50
+save_only_model: true
+eval_strategy: steps
+eval_steps: 30
+generate_eval_examples: false
+logging_steps: 1
+logging_first_step: true
+report_to: none
+dataloader_num_workers: 2
