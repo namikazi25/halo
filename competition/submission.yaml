@@ -48,11 +48,11 @@ optimization:
 finetune:
   checkpoint: "namikazii25/inkling2-mini-the-tell-stage2v2-rlvr"
   recipe: "the_tell/configs/inkling2-mini-stage2v2-rlvr-grpo.yaml"
-  command: "See the_tell/README.md for full end-to-end steps (Stage 1v2 SFT -> /tmp/stage1v2_merged -> /tmp/stage2v2_rlvr_grpo_train.jsonl -> python -m halo.train --config the_tell/configs/inkling2-mini-stage2v2-rlvr-grpo.yaml --report_to=none -> python the_tell/scripts/stack_halo_lora_adapters.py)"
+  command: "python -m halo.train --config the_tell/configs/inkling2-mini-stage2v2-rlvr-grpo.yaml --report_to=none"
   dataset: "namikazii25/the-tell-stage1v2-stage2v2-datasets"
-  dataset_code: "the_tell/scripts/generate_solver_sft_v2.py (Stage 1v2 SFT) and the_tell/scripts/modal_generate_stage2v2_rlvr.py (Stage 2v2 RLVR); end-to-end build instructions in the_tell/README.md"
+  dataset_code: "the_tell/scripts/modal_generate_stage2v2_rlvr.py"
   generated_with:
-    - "modal: thinkingmachines/Inkling-2-Mini (Stage 1v2 on-policy rollouts scored by exact CPU POMDP solver in the_tell/tell/solver.py)"
+    - "modal: thinkingmachines/Inkling-2-Mini (Stage 1v2 on-policy rollouts scored by exact CPU POMDP solver in the_tell/tell/ev.py)"
   eval_command: "python the_tell/scripts/eval_hf.py --model thinkingmachines/Inkling-2-Mini --adapter namikazii25/inkling2-mini-the-tell-stage2v2-rlvr --games 10 --repeats 3 --seed-offset 0 --seed 42 --batch-size 150 --max-new-tokens 4096 --greedy --no-compile --bots bayesian probability honest skeptical bluffer"
   eval_data: "Deterministic Liar's Dice seeds 0..29 (150-game repro) and 0..149 (750-game benchmark), generated on-the-fly by the_tell/tell/game.py with zero external dataset dependency"
   post: ""
