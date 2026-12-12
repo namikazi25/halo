@@ -1,0 +1,33 @@
+{
+  "match": 9,
+  "pos_idx": 128,
+  "seed": 10000270,
+  "seat": 1,
+  "own_hand": [
+    1,
+    1,
+    3,
+    4,
+    5
+  ],
+  "last_bid": "BID 2 5",
+  "opponent": "bayesian",
+  "prompt_key": "3b2855105265bc4b7e90c9543877f1a168a7ed1203c166fb16d675716e393887",
+  "moves": {
+    "baseline": {
+      "parsed": "BID 3 5",
+      "ev": 0.86087,
+      "n_tokens": 281
+    },
+    "p1_neg": {
+      "parsed": "BID 3 5",
+      "ev": 0.86087,
+      "n_tokens": 297
+    },
+    "p1_pos": {
+      "parsed": "CALL",
+      "ev": 0.01739,
+      "n_tokens": 228
+    }
+  }
+}

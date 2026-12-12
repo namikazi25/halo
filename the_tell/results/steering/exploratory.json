@@ -1,0 +1,18 @@
+{
+  "original_minus_calibrated": 0.36,
+  "ci95": [
+    0.13333333333333333,
+    0.5866666666666667
+  ],
+  "controls_increasing": 16,
+  "controls_mean": 0.18947368421052635,
+  "controls_at_least_fitted": 4,
+  "trained_minus_always_call": 0.013888888888888888,
+  "call_ci95": [
+    -0.027777777777777776,
+    0.05555555555555555
+  ],
+  "correct_calls": 69,
+  "correct_raises": 5,
+  "always_call_regret": 0.11544400464925057
+}

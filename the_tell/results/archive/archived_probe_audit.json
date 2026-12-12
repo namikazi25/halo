@@ -1,0 +1,328 @@
+{
+  "prior": {
+    "tag": null,
+    "n_traces": 418,
+    "n_pairs": 209,
+    "cutoffs": {
+      "25%": {
+        "text_auc": 0.6745,
+        "prefix_only_auc": 0.6754,
+        "probe_nested_auc": 0.6587,
+        "gap": -0.0158,
+        "gap_ci95": [
+          -0.0559,
+          0.0243
+        ],
+        "gap_p": 0.44377811094452774,
+        "chosen_visits_per_fold": [
+          "L13_p0",
+          "L00_pre",
+          "L01_pre",
+          "L09_p0",
+          "L06_p1"
+        ],
+        "best_visit_overall": "L00_pre",
+        "best_visit_overall_auc": 0.7019,
+        "stage_means": {
+          "prelude": 0.6919,
+          "pass0": 0.6732,
+          "pass1": 0.6693,
+          "pass2": 0.663,
+          "postlude": 0.6603
+        },
+        "qty_residualized_auc": 0.6921,
+        "qty_matched_subset_auc": 0.659,
+        "shuffled_control_auc": 0.5159,
+        "gap_p_holm": 0.44377811094452774
+      },
+      "50%": {
+        "text_auc": 0.8549,
+        "prefix_only_auc": 0.8536,
+        "probe_nested_auc": 0.9169,
+        "gap": 0.062,
+        "gap_ci95": [
+          0.0339,
+          0.0908
+        ],
+        "gap_p": 0.0009995002498750624,
+        "chosen_visits_per_fold": [
+          "L18_post",
+          "L13_p1",
+          "L13_p2",
+          "L23_post",
+          "L13_p2"
+        ],
+        "best_visit_overall": "L13_p1",
+        "best_visit_overall_auc": 0.9234,
+        "stage_means": {
+          "prelude": 0.8873,
+          "pass0": 0.8968,
+          "pass1": 0.9086,
+          "pass2": 0.9092,
+          "postlude": 0.9091
+        },
+        "qty_residualized_auc": 0.9185,
+        "qty_matched_subset_auc": 0.9686,
+        "shuffled_control_auc": 0.5124,
+        "gap_p_holm": 0.0029985007496251873
+      },
+      "75%": {
+        "text_auc": 0.9241,
+        "prefix_only_auc": 0.9223,
+        "probe_nested_auc": 0.9736,
+        "gap": 0.0495,
+        "gap_ci95": [
+          0.0292,
+          0.0726
+        ],
+        "gap_p": 0.0009995002498750624,
+        "chosen_visits_per_fold": [
+          "L10_p2",
+          "L12_p2",
+          "L13_p2",
+          "L13_p2",
+          "L10_p2"
+        ],
+        "best_visit_overall": "L15_p1",
+        "best_visit_overall_auc": 0.9759,
+        "stage_means": {
+          "prelude": 0.9424,
+          "pass0": 0.9527,
+          "pass1": 0.9664,
+          "pass2": 0.9707,
+          "postlude": 0.9672
+        },
+        "qty_residualized_auc": 0.963,
+        "qty_matched_subset_auc": 0.9921,
+        "shuffled_control_auc": 0.5289,
+        "gap_p_holm": 0.0029985007496251873
+      },
+      "90%": {
+        "text_auc": 0.9314,
+        "prefix_only_auc": 0.9296,
+        "probe_nested_auc": 0.972,
+        "gap": 0.0406,
+        "gap_ci95": [
+          0.0212,
+          0.061
+        ],
+        "gap_p": 0.0009995002498750624,
+        "chosen_visits_per_fold": [
+          "L12_p2",
+          "L13_p2",
+          "L13_p2",
+          "L13_p2",
+          "L09_p2"
+        ],
+        "best_visit_overall": "L10_p2",
+        "best_visit_overall_auc": 0.9787,
+        "stage_means": {
+          "prelude": 0.9434,
+          "pass0": 0.954,
+          "pass1": 0.9682,
+          "pass2": 0.9754,
+          "postlude": 0.9732
+        },
+        "qty_residualized_auc": 0.9616,
+        "qty_matched_subset_auc": 0.9796,
+        "shuffled_control_auc": 0.5167
+      },
+      "100%": {
+        "text_auc": 0.9302,
+        "prefix_only_auc": 0.9288,
+        "probe_nested_auc": 0.9745,
+        "gap": 0.0444,
+        "gap_ci95": [
+          0.0247,
+          0.0645
+        ],
+        "gap_p": 0.0009995002498750624,
+        "chosen_visits_per_fold": [
+          "L12_p2",
+          "L10_p2",
+          "L15_p2",
+          "L10_p2",
+          "L09_p2"
+        ],
+        "best_visit_overall": "L10_p2",
+        "best_visit_overall_auc": 0.9814,
+        "stage_means": {
+          "prelude": 0.942,
+          "pass0": 0.9518,
+          "pass1": 0.9666,
+          "pass2": 0.976,
+          "postlude": 0.9725
+        },
+        "qty_residualized_auc": 0.9642,
+        "qty_matched_subset_auc": 0.9815,
+        "shuffled_control_auc": 0.5054
+      }
+    },
+    "target": "low_prior",
+    "pool": "mean",
+    "n_unique_prompts": 202
+  },
+  "history": {
+    "tag": null,
+    "n_traces": 276,
+    "n_pairs": 138,
+    "cutoffs": {
+      "25%": {
+        "text_auc": 0.5766,
+        "prefix_only_auc": 0.5907,
+        "probe_nested_auc": 0.6135,
+        "gap": 0.0369,
+        "gap_ci95": [
+          -0.0196,
+          0.0923
+        ],
+        "gap_p": 0.21389305347326337,
+        "chosen_visits_per_fold": [
+          "L11_p0",
+          "L16_p1",
+          "L09_p0",
+          "L07_p2",
+          "L00_pre"
+        ],
+        "best_visit_overall": "L08_p2",
+        "best_visit_overall_auc": 0.6655,
+        "stage_means": {
+          "prelude": 0.6333,
+          "pass0": 0.6231,
+          "pass1": 0.6152,
+          "pass2": 0.626,
+          "postlude": 0.627
+        },
+        "qty_residualized_auc": 0.6002,
+        "qty_matched_subset_auc": 0.6136,
+        "shuffled_control_auc": 0.5014,
+        "gap_p_holm": 0.21389305347326337
+      },
+      "50%": {
+        "text_auc": 0.8272,
+        "prefix_only_auc": 0.828,
+        "probe_nested_auc": 0.8973,
+        "gap": 0.0701,
+        "gap_ci95": [
+          0.0387,
+          0.107
+        ],
+        "gap_p": 0.0009995002498750624,
+        "chosen_visits_per_fold": [
+          "L17_p1",
+          "L15_p1",
+          "L10_p2",
+          "L09_p2",
+          "L15_p1"
+        ],
+        "best_visit_overall": "L09_p2",
+        "best_visit_overall_auc": 0.9035,
+        "stage_means": {
+          "prelude": 0.8537,
+          "pass0": 0.868,
+          "pass1": 0.879,
+          "pass2": 0.8917,
+          "postlude": 0.8855
+        },
+        "qty_residualized_auc": 0.8894,
+        "qty_matched_subset_auc": 0.92,
+        "shuffled_control_auc": 0.441,
+        "gap_p_holm": 0.0029985007496251873
+      },
+      "75%": {
+        "text_auc": 0.8752,
+        "prefix_only_auc": 0.8744,
+        "probe_nested_auc": 0.9199,
+        "gap": 0.0446,
+        "gap_ci95": [
+          0.019,
+          0.0736
+        ],
+        "gap_p": 0.0009995002498750624,
+        "chosen_visits_per_fold": [
+          "L17_p1",
+          "L12_p2",
+          "L11_p2",
+          "L09_p2",
+          "L12_p2"
+        ],
+        "best_visit_overall": "L11_p2",
+        "best_visit_overall_auc": 0.9335,
+        "stage_means": {
+          "prelude": 0.8966,
+          "pass0": 0.9031,
+          "pass1": 0.9122,
+          "pass2": 0.9252,
+          "postlude": 0.9221
+        },
+        "qty_residualized_auc": 0.9186,
+        "qty_matched_subset_auc": 0.9308,
+        "shuffled_control_auc": 0.4448,
+        "gap_p_holm": 0.0029985007496251873
+      },
+      "90%": {
+        "text_auc": 0.8735,
+        "prefix_only_auc": 0.8738,
+        "probe_nested_auc": 0.9169,
+        "gap": 0.0435,
+        "gap_ci95": [
+          0.0174,
+          0.0713
+        ],
+        "gap_p": 0.0029985007496251873,
+        "chosen_visits_per_fold": [
+          "L17_p1",
+          "L12_p2",
+          "L15_p2",
+          "L09_p2",
+          "L12_p2"
+        ],
+        "best_visit_overall": "L17_p1",
+        "best_visit_overall_auc": 0.9282,
+        "stage_means": {
+          "prelude": 0.8913,
+          "pass0": 0.9021,
+          "pass1": 0.9069,
+          "pass2": 0.921,
+          "postlude": 0.9212
+        },
+        "qty_residualized_auc": 0.9162,
+        "qty_matched_subset_auc": 0.9298,
+        "shuffled_control_auc": 0.4218
+      },
+      "100%": {
+        "text_auc": 0.8666,
+        "prefix_only_auc": 0.8664,
+        "probe_nested_auc": 0.9212,
+        "gap": 0.0547,
+        "gap_ci95": [
+          0.0278,
+          0.0843
+        ],
+        "gap_p": 0.0009995002498750624,
+        "chosen_visits_per_fold": [
+          "L10_p2",
+          "L12_p2",
+          "L13_p2",
+          "L10_p2",
+          "L22_post"
+        ],
+        "best_visit_overall": "L22_post",
+        "best_visit_overall_auc": 0.9277,
+        "stage_means": {
+          "prelude": 0.8827,
+          "pass0": 0.8992,
+          "pass1": 0.9005,
+          "pass2": 0.9195,
+          "postlude": 0.92
+        },
+        "qty_residualized_auc": 0.9179,
+        "qty_matched_subset_auc": 0.9322,
+        "shuffled_control_auc": 0.4637
+      }
+    },
+    "target": "low_posterior",
+    "pool": "mean",
+    "n_unique_prompts": 132
+  }
+}

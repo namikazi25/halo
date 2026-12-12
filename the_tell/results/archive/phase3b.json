@@ -1,0 +1,3376 @@
+{
+  "panel": "dadbf3f49bfb4196650767070100fbc5487a09865356a3e38bce3738c964e0d2",
+  "arms": {
+    "baseline": {
+      "calls": 52,
+      "low_bids": 60,
+      "high_bids": 36,
+      "invalid": 2,
+      "cutoffs": 0,
+      "regret": 0.03472455182525379,
+      "choice": 0.005502347417840375,
+      "within_raise": 0.020371956608649853,
+      "invalid_loss": 0.008850247798763559,
+      "low": {
+        "calls": 1,
+        "low_bids": 47,
+        "high_bids": 2,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.025746478873239425,
+        "choice": 0.0030985915492957737,
+        "within_raise": 0.022647887323943648,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 2,
+        "low_bids": 13,
+        "high_bids": 34,
+        "invalid": 1,
+        "cutoffs": 0,
+        "regret": 0.06152576815181773,
+        "choice": 0.013408450704225347,
+        "within_raise": 0.038467982502005914,
+        "invalid_loss": 0.00964933494558646
+      },
+      "call": {
+        "calls": 49,
+        "low_bids": 0,
+        "high_bids": 0,
+        "invalid": 1,
+        "cutoffs": 0,
+        "regret": 0.016901408450704217,
+        "choice": 0.0,
+        "within_raise": 0.0,
+        "invalid_loss": 0.016901408450704217
+      }
+    },
+    "native_pos": {
+      "calls": 92,
+      "low_bids": 16,
+      "high_bids": 33,
+      "invalid": 9,
+      "cutoffs": 0,
+      "regret": 0.269329660032556,
+      "choice": 0.17821281072569367,
+      "within_raise": 0.05434985546396348,
+      "invalid_loss": 0.03676699384289884,
+      "low": {
+        "calls": 30,
+        "low_bids": 10,
+        "high_bids": 7,
+        "invalid": 3,
+        "cutoffs": 0,
+        "regret": 0.5808790191183814,
+        "choice": 0.4275045247450098,
+        "within_raise": 0.1015503207950212,
+        "invalid_loss": 0.05182417357835038
+      },
+      "high": {
+        "calls": 12,
+        "low_bids": 6,
+        "high_bids": 26,
+        "invalid": 6,
+        "cutoffs": 0,
+        "regret": 0.22710996097928665,
+        "choice": 0.10713390743207127,
+        "within_raise": 0.061499245596869236,
+        "invalid_loss": 0.05847680795034615
+      },
+      "call": {
+        "calls": 50,
+        "low_bids": 0,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.0,
+        "choice": 0.0,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "native_neg": {
+      "calls": 61,
+      "low_bids": 62,
+      "high_bids": 22,
+      "invalid": 5,
+      "cutoffs": 0,
+      "regret": 0.14272790310539743,
+      "choice": 0.013501376452999215,
+      "within_raise": 0.11281150189028324,
+      "invalid_loss": 0.01641502476211496,
+      "low": {
+        "calls": 0,
+        "low_bids": 46,
+        "high_bids": 4,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.24022711510156328,
+        "choice": 0.0,
+        "within_raise": 0.24022711510156328,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 11,
+        "low_bids": 16,
+        "high_bids": 18,
+        "invalid": 5,
+        "cutoffs": 0,
+        "regret": 0.18795659421462893,
+        "choice": 0.040504129358997644,
+        "within_raise": 0.09820739056928642,
+        "invalid_loss": 0.04924507428634488
+      },
+      "call": {
+        "calls": 50,
+        "low_bids": 0,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.0,
+        "choice": 0.0,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31005_pos": {
+      "calls": 61,
+      "low_bids": 65,
+      "high_bids": 24,
+      "invalid": 0,
+      "cutoffs": 0,
+      "regret": 0.060555832883279814,
+      "choice": 0.019399061032863832,
+      "within_raise": 0.04115677185041599,
+      "invalid_loss": 0.0,
+      "low": {
+        "calls": 2,
+        "low_bids": 45,
+        "high_bids": 3,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.06185963062051028,
+        "choice": 0.0061971830985915475,
+        "within_raise": 0.05566244752191874,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 9,
+        "low_bids": 20,
+        "high_bids": 21,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.11980786802932916,
+        "choice": 0.05199999999999994,
+        "within_raise": 0.06780786802932923,
+        "invalid_loss": 0.0
+      },
+      "call": {
+        "calls": 50,
+        "low_bids": 0,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.0,
+        "choice": 0.0,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31005_neg": {
+      "calls": 52,
+      "low_bids": 68,
+      "high_bids": 24,
+      "invalid": 6,
+      "cutoffs": 0,
+      "regret": 0.05843302550089564,
+      "choice": 0.004300469483568072,
+      "within_raise": 0.033316886383603105,
+      "invalid_loss": 0.020815669633724467,
+      "low": {
+        "calls": 1,
+        "low_bids": 48,
+        "high_bids": 1,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.014422535211267599,
+        "choice": 0.0030985915492957737,
+        "within_raise": 0.011323943661971824,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 2,
+        "low_bids": 20,
+        "high_bids": 23,
+        "invalid": 5,
+        "cutoffs": 0,
+        "regret": 0.1475270854268486,
+        "choice": 0.009802816901408442,
+        "within_raise": 0.0886267154888375,
+        "invalid_loss": 0.04909755303660266
+      },
+      "call": {
+        "calls": 49,
+        "low_bids": 0,
+        "high_bids": 0,
+        "invalid": 1,
+        "cutoffs": 0,
+        "regret": 0.013349455864570743,
+        "choice": 0.0,
+        "within_raise": 0.0,
+        "invalid_loss": 0.013349455864570743
+      }
+    },
+    "orth31027_pos": {
+      "calls": 62,
+      "low_bids": 67,
+      "high_bids": 20,
+      "invalid": 1,
+      "cutoffs": 0,
+      "regret": 0.08418385621544071,
+      "choice": 0.034678570384532155,
+      "within_raise": 0.04619334744836684,
+      "invalid_loss": 0.003311938382541721,
+      "low": {
+        "calls": 1,
+        "low_bids": 45,
+        "high_bids": 4,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.06093711960430076,
+        "choice": 0.015641344956413453,
+        "within_raise": 0.045295774647887296,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 11,
+        "low_bids": 22,
+        "high_bids": 16,
+        "invalid": 1,
+        "cutoffs": 0,
+        "regret": 0.19161444904202138,
+        "choice": 0.08839436619718302,
+        "within_raise": 0.09328426769721322,
+        "invalid_loss": 0.009935815147625163
+      },
+      "call": {
+        "calls": 50,
+        "low_bids": 0,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.0,
+        "choice": 0.0,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31027_neg": {
+      "calls": 52,
+      "low_bids": 68,
+      "high_bids": 29,
+      "invalid": 1,
+      "cutoffs": 0,
+      "regret": 0.04345337011633322,
+      "choice": 0.008637526687741013,
+      "within_raise": 0.03159939844673005,
+      "invalid_loss": 0.0032164449818621534,
+      "low": {
+        "calls": 0,
+        "low_bids": 48,
+        "high_bids": 2,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.022647887323943648,
+        "choice": 0.0,
+        "within_raise": 0.022647887323943648,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 3,
+        "low_bids": 20,
+        "high_bids": 26,
+        "invalid": 1,
+        "cutoffs": 0,
+        "regret": 0.09751503992646449,
+        "choice": 0.015715396964631492,
+        "within_raise": 0.0721503080162465,
+        "invalid_loss": 0.00964933494558646
+      },
+      "call": {
+        "calls": 49,
+        "low_bids": 0,
+        "high_bids": 1,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.010197183098591545,
+        "choice": 0.010197183098591545,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31017_pos": {
+      "calls": 50,
+      "low_bids": 50,
+      "high_bids": 38,
+      "invalid": 12,
+      "cutoffs": 0,
+      "regret": 0.07255733969583668,
+      "choice": 0.010985915492957741,
+      "within_raise": 0.020995258047587957,
+      "invalid_loss": 0.04057616615529098,
+      "low": {
+        "calls": 1,
+        "low_bids": 43,
+        "high_bids": 4,
+        "invalid": 2,
+        "cutoffs": 0,
+        "regret": 0.08781509739991059,
+        "choice": 0.018028169014084498,
+        "within_raise": 0.045295774647887296,
+        "invalid_loss": 0.024491153737938788
+      },
+      "high": {
+        "calls": 0,
+        "low_bids": 6,
+        "high_bids": 34,
+        "invalid": 10,
+        "cutoffs": 0,
+        "regret": 0.11492734422281073,
+        "choice": 0.0,
+        "within_raise": 0.017689999494876575,
+        "invalid_loss": 0.09723734472793417
+      },
+      "call": {
+        "calls": 49,
+        "low_bids": 1,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.014929577464788726,
+        "choice": 0.014929577464788726,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31017_neg": {
+      "calls": 54,
+      "low_bids": 70,
+      "high_bids": 26,
+      "invalid": 0,
+      "cutoffs": 0,
+      "regret": 0.06694050193707402,
+      "choice": 0.019907202450903,
+      "within_raise": 0.04703329948617101,
+      "invalid_loss": 0.0,
+      "low": {
+        "calls": 2,
+        "low_bids": 47,
+        "high_bids": 1,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.026875104934241185,
+        "choice": 0.02112676056338027,
+        "within_raise": 0.005748344370860913,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 3,
+        "low_bids": 22,
+        "high_bids": 25,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.16515437098906055,
+        "choice": 0.02980281690140843,
+        "within_raise": 0.1353515540876521,
+        "invalid_loss": 0.0
+      },
+      "call": {
+        "calls": 49,
+        "low_bids": 1,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.008792029887920305,
+        "choice": 0.008792029887920305,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31015_pos": {
+      "calls": 59,
+      "low_bids": 36,
+      "high_bids": 52,
+      "invalid": 3,
+      "cutoffs": 0,
+      "regret": 0.12182192657161214,
+      "choice": 0.01990610328638496,
+      "within_raise": 0.09152013650730678,
+      "invalid_loss": 0.010395686777920417,
+      "low": {
+        "calls": 3,
+        "low_bids": 35,
+        "high_bids": 10,
+        "invalid": 2,
+        "cutoffs": 0,
+        "regret": 0.23786490953735823,
+        "choice": 0.024225352112676048,
+        "within_raise": 0.19184678280520664,
+        "invalid_loss": 0.021792774619475538
+      },
+      "high": {
+        "calls": 6,
+        "low_bids": 1,
+        "high_bids": 42,
+        "invalid": 1,
+        "cutoffs": 0,
+        "regret": 0.1276008701774782,
+        "choice": 0.03549295774647883,
+        "within_raise": 0.08271362671671366,
+        "invalid_loss": 0.009394285714285711
+      },
+      "call": {
+        "calls": 50,
+        "low_bids": 0,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.0,
+        "choice": 0.0,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31015_neg": {
+      "calls": 66,
+      "low_bids": 70,
+      "high_bids": 13,
+      "invalid": 1,
+      "cutoffs": 0,
+      "regret": 0.09122300674550064,
+      "choice": 0.04469483568075113,
+      "within_raise": 0.04335543310940285,
+      "invalid_loss": 0.0031727379553466526,
+      "low": {
+        "calls": 1,
+        "low_bids": 45,
+        "high_bids": 4,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.05699907581696454,
+        "choice": 0.0030985915492957737,
+        "within_raise": 0.05390048426766876,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 15,
+        "low_bids": 25,
+        "high_bids": 9,
+        "invalid": 1,
+        "cutoffs": 0,
+        "regret": 0.21666994441953735,
+        "choice": 0.13098591549295763,
+        "within_raise": 0.07616581506053978,
+        "invalid_loss": 0.009518213866039958
+      },
+      "call": {
+        "calls": 50,
+        "low_bids": 0,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.0,
+        "choice": 0.0,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "zero": {
+      "calls": 52,
+      "low_bids": 60,
+      "high_bids": 36,
+      "invalid": 2,
+      "cutoffs": 0,
+      "regret": 0.03472455182525379,
+      "choice": 0.005502347417840375,
+      "within_raise": 0.020371956608649853,
+      "invalid_loss": 0.008850247798763559,
+      "low": {
+        "calls": 1,
+        "low_bids": 47,
+        "high_bids": 2,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.025746478873239425,
+        "choice": 0.0030985915492957737,
+        "within_raise": 0.022647887323943648,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 2,
+        "low_bids": 13,
+        "high_bids": 34,
+        "invalid": 1,
+        "cutoffs": 0,
+        "regret": 0.06152576815181773,
+        "choice": 0.013408450704225347,
+        "within_raise": 0.038467982502005914,
+        "invalid_loss": 0.00964933494558646
+      },
+      "call": {
+        "calls": 49,
+        "low_bids": 0,
+        "high_bids": 0,
+        "invalid": 1,
+        "cutoffs": 0,
+        "regret": 0.016901408450704217,
+        "choice": 0.0,
+        "within_raise": 0.0,
+        "invalid_loss": 0.016901408450704217
+      }
+    },
+    "orth31001_pos": {
+      "calls": 92,
+      "low_bids": 31,
+      "high_bids": 27,
+      "invalid": 0,
+      "cutoffs": 0,
+      "regret": 0.16479391435445417,
+      "choice": 0.14493148608513187,
+      "within_raise": 0.019862428269322274,
+      "invalid_loss": 0.0,
+      "low": {
+        "calls": 24,
+        "low_bids": 24,
+        "high_bids": 2,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.34448651840769445,
+        "choice": 0.31291364283079587,
+        "within_raise": 0.03157287557689855,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 18,
+        "low_bids": 7,
+        "high_bids": 25,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.14989522465566804,
+        "choice": 0.12188081542459976,
+        "within_raise": 0.02801440923106828,
+        "invalid_loss": 0.0
+      },
+      "call": {
+        "calls": 50,
+        "low_bids": 0,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.0,
+        "choice": 0.0,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31001_neg": {
+      "calls": 51,
+      "low_bids": 43,
+      "high_bids": 44,
+      "invalid": 12,
+      "cutoffs": 0,
+      "regret": 0.1199780849064507,
+      "choice": 0.0010328638497652562,
+      "within_raise": 0.07018667435765416,
+      "invalid_loss": 0.04875854669903132,
+      "low": {
+        "calls": 0,
+        "low_bids": 32,
+        "high_bids": 13,
+        "invalid": 5,
+        "cutoffs": 0,
+        "regret": 0.2231562220571376,
+        "choice": 0.0,
+        "within_raise": 0.1445805612769453,
+        "invalid_loss": 0.07857566078019229
+      },
+      "high": {
+        "calls": 1,
+        "low_bids": 11,
+        "high_bids": 31,
+        "invalid": 7,
+        "cutoffs": 0,
+        "regret": 0.13677803266221458,
+        "choice": 0.003098591549295768,
+        "within_raise": 0.06597946179601716,
+        "invalid_loss": 0.06769997931690167
+      },
+      "call": {
+        "calls": 50,
+        "low_bids": 0,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.0,
+        "choice": 0.0,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31023_pos": {
+      "calls": 72,
+      "low_bids": 68,
+      "high_bids": 9,
+      "invalid": 1,
+      "cutoffs": 0,
+      "regret": 0.11841718051504779,
+      "choice": 0.057420333621205064,
+      "within_raise": 0.057684908511300995,
+      "invalid_loss": 0.003311938382541721,
+      "low": {
+        "calls": 4,
+        "low_bids": 43,
+        "high_bids": 3,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.08067139754835954,
+        "choice": 0.05227516585355498,
+        "within_raise": 0.028396231694804562,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 18,
+        "low_bids": 25,
+        "high_bids": 6,
+        "invalid": 1,
+        "cutoffs": 0,
+        "regret": 0.2745801439967839,
+        "choice": 0.11998583501006024,
+        "within_raise": 0.14465849383909846,
+        "invalid_loss": 0.009935815147625163
+      },
+      "call": {
+        "calls": 50,
+        "low_bids": 0,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.0,
+        "choice": 0.0,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31023_neg": {
+      "calls": 46,
+      "low_bids": 48,
+      "high_bids": 46,
+      "invalid": 10,
+      "cutoffs": 0,
+      "regret": 0.09517359083955054,
+      "choice": 0.008864347231290608,
+      "within_raise": 0.053467899096083044,
+      "invalid_loss": 0.032841344512176886,
+      "low": {
+        "calls": 0,
+        "low_bids": 41,
+        "high_bids": 6,
+        "invalid": 3,
+        "cutoffs": 0,
+        "regret": 0.1257087547982762,
+        "choice": 0.0,
+        "within_raise": 0.09493188677462314,
+        "invalid_loss": 0.030776868023653075
+      },
+      "high": {
+        "calls": 0,
+        "low_bids": 7,
+        "high_bids": 36,
+        "invalid": 7,
+        "cutoffs": 0,
+        "regret": 0.13321897602650362,
+        "choice": 0.0,
+        "within_raise": 0.06547181051362601,
+        "invalid_loss": 0.06774716551287761
+      },
+      "call": {
+        "calls": 46,
+        "low_bids": 0,
+        "high_bids": 4,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.026593041693871822,
+        "choice": 0.026593041693871822,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31035_pos": {
+      "calls": 66,
+      "low_bids": 67,
+      "high_bids": 14,
+      "invalid": 3,
+      "cutoffs": 0,
+      "regret": 0.09794738404755925,
+      "choice": 0.04440095762211233,
+      "within_raise": 0.043749811705016815,
+      "invalid_loss": 0.009796614720430096,
+      "low": {
+        "calls": 5,
+        "low_bids": 42,
+        "high_bids": 3,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.08338735429691273,
+        "choice": 0.06028169014084504,
+        "within_raise": 0.02310566415606767,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 11,
+        "low_bids": 25,
+        "high_bids": 11,
+        "invalid": 3,
+        "cutoffs": 0,
+        "regret": 0.210454797845765,
+        "choice": 0.07292118272549195,
+        "within_raise": 0.10814377095898278,
+        "invalid_loss": 0.029389844161290285
+      },
+      "call": {
+        "calls": 50,
+        "low_bids": 0,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.0,
+        "choice": 0.0,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31035_neg": {
+      "calls": 46,
+      "low_bids": 60,
+      "high_bids": 43,
+      "invalid": 1,
+      "cutoffs": 0,
+      "regret": 0.053950957903145066,
+      "choice": 0.0180281690140845,
+      "within_raise": 0.032706343907198406,
+      "invalid_loss": 0.0032164449818621534,
+      "low": {
+        "calls": 1,
+        "low_bids": 48,
+        "high_bids": 1,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.034020265612476265,
+        "choice": 0.0030985915492957737,
+        "within_raise": 0.030921674063180492,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 0,
+        "low_bids": 12,
+        "high_bids": 37,
+        "invalid": 1,
+        "cutoffs": 0,
+        "regret": 0.07684669260400119,
+        "choice": 0.0,
+        "within_raise": 0.06719735765841472,
+        "invalid_loss": 0.00964933494558646
+      },
+      "call": {
+        "calls": 45,
+        "low_bids": 0,
+        "high_bids": 5,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.05098591549295772,
+        "choice": 0.05098591549295772,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31042_pos": {
+      "calls": 70,
+      "low_bids": 72,
+      "high_bids": 8,
+      "invalid": 0,
+      "cutoffs": 0,
+      "regret": 0.0903045722648559,
+      "choice": 0.05332861167002008,
+      "within_raise": 0.036975960594835836,
+      "invalid_loss": 0.0,
+      "low": {
+        "calls": 2,
+        "low_bids": 47,
+        "high_bids": 1,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.03047476914466932,
+        "choice": 0.0061971830985915475,
+        "within_raise": 0.02427758604607777,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 18,
+        "low_bids": 25,
+        "high_bids": 7,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.2404389476498984,
+        "choice": 0.15378865191146868,
+        "within_raise": 0.08665029573842974,
+        "invalid_loss": 0.0
+      },
+      "call": {
+        "calls": 50,
+        "low_bids": 0,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.0,
+        "choice": 0.0,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31042_neg": {
+      "calls": 52,
+      "low_bids": 48,
+      "high_bids": 50,
+      "invalid": 0,
+      "cutoffs": 0,
+      "regret": 0.11382923617170959,
+      "choice": 0.026207870016810613,
+      "within_raise": 0.087621366154899,
+      "invalid_loss": 0.0,
+      "low": {
+        "calls": 4,
+        "low_bids": 35,
+        "high_bids": 11,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.22257097663994652,
+        "choice": 0.05822924385324875,
+        "within_raise": 0.16434173278669778,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 0,
+        "low_bids": 13,
+        "high_bids": 37,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.0985223656779992,
+        "choice": 0.0,
+        "within_raise": 0.0985223656779992,
+        "invalid_loss": 0.0
+      },
+      "call": {
+        "calls": 48,
+        "low_bids": 0,
+        "high_bids": 2,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.02039436619718309,
+        "choice": 0.02039436619718309,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31010_pos": {
+      "calls": 51,
+      "low_bids": 49,
+      "high_bids": 34,
+      "invalid": 16,
+      "cutoffs": 0,
+      "regret": 0.08367686082502374,
+      "choice": 0.0010328638497652562,
+      "within_raise": 0.030698426488464794,
+      "invalid_loss": 0.05194557048679369,
+      "low": {
+        "calls": 0,
+        "low_bids": 43,
+        "high_bids": 7,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.07934217469198751,
+        "choice": 0.0,
+        "within_raise": 0.07934217469198751,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 1,
+        "low_bids": 6,
+        "high_bids": 27,
+        "invalid": 16,
+        "cutoffs": 0,
+        "regret": 0.17168840778308372,
+        "choice": 0.003098591549295768,
+        "within_raise": 0.012753104773406892,
+        "invalid_loss": 0.15583671146038106
+      },
+      "call": {
+        "calls": 50,
+        "low_bids": 0,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.0,
+        "choice": 0.0,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31010_neg": {
+      "calls": 58,
+      "low_bids": 71,
+      "high_bids": 21,
+      "invalid": 0,
+      "cutoffs": 0,
+      "regret": 0.07165365463319215,
+      "choice": 0.024906660487799475,
+      "within_raise": 0.04674699414539267,
+      "invalid_loss": 0.0,
+      "low": {
+        "calls": 0,
+        "low_bids": 49,
+        "high_bids": 1,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.04729960786704979,
+        "choice": 0.0,
+        "within_raise": 0.04729960786704979,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 9,
+        "low_bids": 21,
+        "high_bids": 20,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.1555109447516806,
+        "choice": 0.06529577464788726,
+        "within_raise": 0.09021517010379335,
+        "invalid_loss": 0.0
+      },
+      "call": {
+        "calls": 49,
+        "low_bids": 1,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.012150411280846067,
+        "choice": 0.009424206815511166,
+        "within_raise": 0.0027262044653348994,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31037_pos": {
+      "calls": 47,
+      "low_bids": 73,
+      "high_bids": 27,
+      "invalid": 3,
+      "cutoffs": 0,
+      "regret": 0.06911549720561538,
+      "choice": 0.005587500958392418,
+      "within_raise": 0.05364135484951188,
+      "invalid_loss": 0.009886641397711088,
+      "low": {
+        "calls": 0,
+        "low_bids": 48,
+        "high_bids": 2,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.022647887323943648,
+        "choice": 0.0,
+        "within_raise": 0.022647887323943648,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 0,
+        "low_bids": 25,
+        "high_bids": 22,
+        "invalid": 3,
+        "cutoffs": 0,
+        "regret": 0.1679361014177253,
+        "choice": 0.0,
+        "within_raise": 0.13827617722459198,
+        "invalid_loss": 0.029659924193133264
+      },
+      "call": {
+        "calls": 47,
+        "low_bids": 0,
+        "high_bids": 3,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.016762502875177256,
+        "choice": 0.016762502875177256,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31037_neg": {
+      "calls": 64,
+      "low_bids": 45,
+      "high_bids": 38,
+      "invalid": 3,
+      "cutoffs": 0,
+      "regret": 0.134066533242535,
+      "choice": 0.07441933469362602,
+      "within_raise": 0.04796228509857836,
+      "invalid_loss": 0.011684913450330625,
+      "low": {
+        "calls": 12,
+        "low_bids": 32,
+        "high_bids": 5,
+        "invalid": 1,
+        "cutoffs": 0,
+        "regret": 0.31106985916777813,
+        "choice": 0.18433789576471746,
+        "within_raise": 0.11084477186369522,
+        "invalid_loss": 0.015887191539365457
+      },
+      "high": {
+        "calls": 3,
+        "low_bids": 12,
+        "high_bids": 33,
+        "invalid": 2,
+        "cutoffs": 0,
+        "regret": 0.08201244914507473,
+        "choice": 0.02980281690140843,
+        "within_raise": 0.03304208343203989,
+        "invalid_loss": 0.019167548811626422
+      },
+      "call": {
+        "calls": 49,
+        "low_bids": 1,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.009117291414752123,
+        "choice": 0.009117291414752123,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31040_pos": {
+      "calls": 58,
+      "low_bids": 65,
+      "high_bids": 26,
+      "invalid": 1,
+      "cutoffs": 0,
+      "regret": 0.07775753268790148,
+      "choice": 0.030140845070422514,
+      "within_raise": 0.04430474923493724,
+      "invalid_loss": 0.003311938382541721,
+      "low": {
+        "calls": 3,
+        "low_bids": 44,
+        "high_bids": 3,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.08061651241084646,
+        "choice": 0.024225352112676048,
+        "within_raise": 0.05639116029817041,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 5,
+        "low_bids": 21,
+        "high_bids": 23,
+        "invalid": 1,
+        "cutoffs": 0,
+        "regret": 0.152656085652858,
+        "choice": 0.0661971830985915,
+        "within_raise": 0.07652308740664132,
+        "invalid_loss": 0.009935815147625163
+      },
+      "call": {
+        "calls": 50,
+        "low_bids": 0,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.0,
+        "choice": 0.0,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31040_neg": {
+      "calls": 54,
+      "low_bids": 45,
+      "high_bids": 51,
+      "invalid": 0,
+      "cutoffs": 0,
+      "regret": 0.08327449758042278,
+      "choice": 0.03349539829261997,
+      "within_raise": 0.04977909928780282,
+      "invalid_loss": 0.0,
+      "low": {
+        "calls": 6,
+        "low_bids": 35,
+        "high_bids": 9,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.18592115235299514,
+        "choice": 0.08149698189134806,
+        "within_raise": 0.10442417046164706,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 0,
+        "low_bids": 9,
+        "high_bids": 41,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.042820972980839846,
+        "choice": 0.0,
+        "within_raise": 0.042820972980839846,
+        "invalid_loss": 0.0
+      },
+      "call": {
+        "calls": 48,
+        "low_bids": 1,
+        "high_bids": 1,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.021081367407433396,
+        "choice": 0.018989212986511846,
+        "within_raise": 0.0020921544209215447,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31033_pos": {
+      "calls": 46,
+      "low_bids": 50,
+      "high_bids": 50,
+      "invalid": 4,
+      "cutoffs": 0,
+      "regret": 0.09169372090963882,
+      "choice": 0.019759414771171237,
+      "within_raise": 0.05126986645725252,
+      "invalid_loss": 0.020664439681215056,
+      "low": {
+        "calls": 2,
+        "low_bids": 40,
+        "high_bids": 7,
+        "invalid": 1,
+        "cutoffs": 0,
+        "regret": 0.142713313135324,
+        "choice": 0.0061971830985915475,
+        "within_raise": 0.11848796102264797,
+        "invalid_loss": 0.018028169014084498
+      },
+      "high": {
+        "calls": 2,
+        "low_bids": 7,
+        "high_bids": 41,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.04085960337463005,
+        "choice": 0.013408450704225347,
+        "within_raise": 0.0274511526704047,
+        "invalid_loss": 0.0
+      },
+      "call": {
+        "calls": 42,
+        "low_bids": 3,
+        "high_bids": 2,
+        "invalid": 3,
+        "cutoffs": 0,
+        "regret": 0.09150824621896234,
+        "choice": 0.03967261051069682,
+        "within_raise": 0.007870485678704858,
+        "invalid_loss": 0.04396515002956067
+      }
+    },
+    "orth31033_neg": {
+      "calls": 55,
+      "low_bids": 69,
+      "high_bids": 26,
+      "invalid": 0,
+      "cutoffs": 0,
+      "regret": 0.06237032661435248,
+      "choice": 0.011999999999999993,
+      "within_raise": 0.05037032661435249,
+      "invalid_loss": 0.0,
+      "low": {
+        "calls": 2,
+        "low_bids": 43,
+        "high_bids": 5,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.08084507042253516,
+        "choice": 0.0061971830985915475,
+        "within_raise": 0.07464788732394362,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 3,
+        "low_bids": 26,
+        "high_bids": 21,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.10626590942052229,
+        "choice": 0.02980281690140843,
+        "within_raise": 0.07646309251911385,
+        "invalid_loss": 0.0
+      },
+      "call": {
+        "calls": 50,
+        "low_bids": 0,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.0,
+        "choice": 0.0,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31030_pos": {
+      "calls": 48,
+      "low_bids": 50,
+      "high_bids": 45,
+      "invalid": 7,
+      "cutoffs": 0,
+      "regret": 0.10323005301951214,
+      "choice": 0.02561502347417839,
+      "within_raise": 0.05471532844533042,
+      "invalid_loss": 0.022899701100003333,
+      "low": {
+        "calls": 2,
+        "low_bids": 37,
+        "high_bids": 11,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.13970840388209502,
+        "choice": 0.036056338028168995,
+        "within_raise": 0.10365206585392603,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 0,
+        "low_bids": 13,
+        "high_bids": 30,
+        "invalid": 7,
+        "cutoffs": 0,
+        "regret": 0.12919302278207526,
+        "choice": 0.0,
+        "within_raise": 0.06049391948206525,
+        "invalid_loss": 0.06869910330001
+      },
+      "call": {
+        "calls": 46,
+        "low_bids": 0,
+        "high_bids": 4,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.04078873239436618,
+        "choice": 0.04078873239436618,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31030_neg": {
+      "calls": 59,
+      "low_bids": 54,
+      "high_bids": 36,
+      "invalid": 1,
+      "cutoffs": 0,
+      "regret": 0.047919908700935314,
+      "choice": 0.01827132950464241,
+      "within_raise": 0.02643213421443076,
+      "invalid_loss": 0.0032164449818621534,
+      "low": {
+        "calls": 1,
+        "low_bids": 46,
+        "high_bids": 3,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.05157101007927706,
+        "choice": 0.0030985915492957737,
+        "within_raise": 0.048472418529981284,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 8,
+        "low_bids": 8,
+        "high_bids": 33,
+        "invalid": 1,
+        "cutoffs": 0,
+        "regret": 0.0921887160235289,
+        "choice": 0.05171539696463146,
+        "within_raise": 0.030823984113310995,
+        "invalid_loss": 0.00964933494558646
+      },
+      "call": {
+        "calls": 50,
+        "low_bids": 0,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.0,
+        "choice": 0.0,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31021_pos": {
+      "calls": 54,
+      "low_bids": 56,
+      "high_bids": 38,
+      "invalid": 2,
+      "cutoffs": 0,
+      "regret": 0.06725747103921284,
+      "choice": 0.010309859154929574,
+      "within_raise": 0.0487034804288842,
+      "invalid_loss": 0.008244131455399057,
+      "low": {
+        "calls": 3,
+        "low_bids": 39,
+        "high_bids": 7,
+        "invalid": 1,
+        "cutoffs": 0,
+        "regret": 0.12592275977711637,
+        "choice": 0.024225352112676048,
+        "within_raise": 0.08366923865035583,
+        "invalid_loss": 0.018028169014084498
+      },
+      "high": {
+        "calls": 1,
+        "low_bids": 17,
+        "high_bids": 31,
+        "invalid": 1,
+        "cutoffs": 0,
+        "regret": 0.07584965334052213,
+        "choice": 0.0067042253521126735,
+        "within_raise": 0.06244120263629678,
+        "invalid_loss": 0.0067042253521126735
+      },
+      "call": {
+        "calls": 50,
+        "low_bids": 0,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.0,
+        "choice": 0.0,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31021_neg": {
+      "calls": 58,
+      "low_bids": 69,
+      "high_bids": 23,
+      "invalid": 0,
+      "cutoffs": 0,
+      "regret": 0.0719464865540696,
+      "choice": 0.012639293183146792,
+      "within_raise": 0.0593071933709228,
+      "invalid_loss": 0.0,
+      "low": {
+        "calls": 1,
+        "low_bids": 45,
+        "high_bids": 4,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.051819995708401484,
+        "choice": 0.0030985915492957737,
+        "within_raise": 0.04872140415910571,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 9,
+        "low_bids": 24,
+        "high_bids": 17,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.15708749989732462,
+        "choice": 0.027887323943661918,
+        "within_raise": 0.1292001759536627,
+        "invalid_loss": 0.0
+      },
+      "call": {
+        "calls": 48,
+        "low_bids": 0,
+        "high_bids": 2,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.006931964056482687,
+        "choice": 0.006931964056482687,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31018_pos": {
+      "calls": 60,
+      "low_bids": 55,
+      "high_bids": 35,
+      "invalid": 0,
+      "cutoffs": 0,
+      "regret": 0.058917111830757395,
+      "choice": 0.022140845070422518,
+      "within_raise": 0.03677626676033488,
+      "invalid_loss": 0.0,
+      "low": {
+        "calls": 3,
+        "low_bids": 46,
+        "high_bids": 1,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.05311331376192889,
+        "choice": 0.024225352112676048,
+        "within_raise": 0.028887961649252843,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 7,
+        "low_bids": 9,
+        "high_bids": 34,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.1236380217303433,
+        "choice": 0.0421971830985915,
+        "within_raise": 0.08144083863175182,
+        "invalid_loss": 0.0
+      },
+      "call": {
+        "calls": 50,
+        "low_bids": 0,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.0,
+        "choice": 0.0,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31018_neg": {
+      "calls": 64,
+      "low_bids": 55,
+      "high_bids": 30,
+      "invalid": 1,
+      "cutoffs": 0,
+      "regret": 0.11846883133863581,
+      "choice": 0.06323070062715651,
+      "within_raise": 0.04960432789457791,
+      "invalid_loss": 0.005633802816901406,
+      "low": {
+        "calls": 7,
+        "low_bids": 38,
+        "high_bids": 5,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.16909379978535446,
+        "choice": 0.08795996661520235,
+        "within_raise": 0.08113383317015214,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 9,
+        "low_bids": 16,
+        "high_bids": 25,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.1531859336671727,
+        "choice": 0.08680255780147846,
+        "within_raise": 0.06638337586569425,
+        "invalid_loss": 0.0
+      },
+      "call": {
+        "calls": 48,
+        "low_bids": 1,
+        "high_bids": 0,
+        "invalid": 1,
+        "cutoffs": 0,
+        "regret": 0.03312676056338027,
+        "choice": 0.014929577464788726,
+        "within_raise": 0.0012957746478873236,
+        "invalid_loss": 0.016901408450704217
+      }
+    },
+    "orth31048_pos": {
+      "calls": 50,
+      "low_bids": 57,
+      "high_bids": 42,
+      "invalid": 1,
+      "cutoffs": 0,
+      "regret": 0.07181743369846967,
+      "choice": 0.005633802816901406,
+      "within_raise": 0.06292086624894064,
+      "invalid_loss": 0.0032627646326276465,
+      "low": {
+        "calls": 0,
+        "low_bids": 46,
+        "high_bids": 4,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.12093353744900044,
+        "choice": 0.0,
+        "within_raise": 0.12093353744900044,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 1,
+        "low_bids": 11,
+        "high_bids": 37,
+        "invalid": 1,
+        "cutoffs": 0,
+        "regret": 0.08432158054781706,
+        "choice": 0.0067042253521126735,
+        "within_raise": 0.06782906129782146,
+        "invalid_loss": 0.00978829389788294
+      },
+      "call": {
+        "calls": 49,
+        "low_bids": 0,
+        "high_bids": 1,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.010197183098591545,
+        "choice": 0.010197183098591545,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31048_neg": {
+      "calls": 68,
+      "low_bids": 64,
+      "high_bids": 17,
+      "invalid": 1,
+      "cutoffs": 0,
+      "regret": 0.08034401711818841,
+      "choice": 0.02983135633227486,
+      "within_raise": 0.0472962158040514,
+      "invalid_loss": 0.0032164449818621534,
+      "low": {
+        "calls": 2,
+        "low_bids": 43,
+        "high_bids": 5,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.07937886847861762,
+        "choice": 0.00938430583501006,
+        "within_raise": 0.06999456264360758,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 16,
+        "low_bids": 21,
+        "high_bids": 12,
+        "invalid": 1,
+        "cutoffs": 0,
+        "regret": 0.16165318287594757,
+        "choice": 0.08010976316181452,
+        "within_raise": 0.07189408476854663,
+        "invalid_loss": 0.00964933494558646
+      },
+      "call": {
+        "calls": 50,
+        "low_bids": 0,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.0,
+        "choice": 0.0,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31046_pos": {
+      "calls": 52,
+      "low_bids": 62,
+      "high_bids": 28,
+      "invalid": 8,
+      "cutoffs": 0,
+      "regret": 0.06040977237549761,
+      "choice": 0.006029268178602538,
+      "within_raise": 0.02826435811502959,
+      "invalid_loss": 0.02611614608186549,
+      "low": {
+        "calls": 1,
+        "low_bids": 47,
+        "high_bids": 2,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.025746478873239425,
+        "choice": 0.0030985915492957737,
+        "within_raise": 0.022647887323943648,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 2,
+        "low_bids": 14,
+        "high_bids": 26,
+        "invalid": 8,
+        "cutoffs": 0,
+        "regret": 0.14669080836533313,
+        "choice": 0.006197183098591536,
+        "within_raise": 0.06214518702114511,
+        "invalid_loss": 0.07834843824559647
+      },
+      "call": {
+        "calls": 49,
+        "low_bids": 1,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.008792029887920305,
+        "choice": 0.008792029887920305,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31046_neg": {
+      "calls": 68,
+      "low_bids": 47,
+      "high_bids": 35,
+      "invalid": 0,
+      "cutoffs": 0,
+      "regret": 0.08735652360013144,
+      "choice": 0.037977899390073296,
+      "within_raise": 0.04937862421005814,
+      "invalid_loss": 0.0,
+      "low": {
+        "calls": 6,
+        "low_bids": 37,
+        "high_bids": 7,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.15028151051352243,
+        "choice": 0.0315173106795887,
+        "within_raise": 0.11876419983393373,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 12,
+        "low_bids": 10,
+        "high_bids": 28,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.11178806028687188,
+        "choice": 0.08241638749063117,
+        "within_raise": 0.029371672796240686,
+        "invalid_loss": 0.0
+      },
+      "call": {
+        "calls": 50,
+        "low_bids": 0,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.0,
+        "choice": 0.0,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31014_pos": {
+      "calls": 61,
+      "low_bids": 73,
+      "high_bids": 16,
+      "invalid": 0,
+      "cutoffs": 0,
+      "regret": 0.08259517248175192,
+      "choice": 0.03720297709879031,
+      "within_raise": 0.045392195382961624,
+      "invalid_loss": 0.0,
+      "low": {
+        "calls": 2,
+        "low_bids": 47,
+        "high_bids": 1,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.027918769964085325,
+        "choice": 0.02112676056338027,
+        "within_raise": 0.006792009400705053,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 10,
+        "low_bids": 25,
+        "high_bids": 15,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.2110747175932502,
+        "choice": 0.08169014084507036,
+        "within_raise": 0.12938457674817982,
+        "invalid_loss": 0.0
+      },
+      "call": {
+        "calls": 49,
+        "low_bids": 1,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.008792029887920305,
+        "choice": 0.008792029887920305,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31014_neg": {
+      "calls": 58,
+      "low_bids": 34,
+      "high_bids": 39,
+      "invalid": 19,
+      "cutoffs": 0,
+      "regret": 0.1855248579221946,
+      "choice": 0.06836210253534235,
+      "within_raise": 0.05108871221347023,
+      "invalid_loss": 0.06607404317338204,
+      "low": {
+        "calls": 12,
+        "low_bids": 25,
+        "high_bids": 8,
+        "invalid": 5,
+        "cutoffs": 0,
+        "regret": 0.3308249462534225,
+        "choice": 0.16779053295813973,
+        "within_raise": 0.10794366197183093,
+        "invalid_loss": 0.055090751323451856
+      },
+      "high": {
+        "calls": 1,
+        "low_bids": 9,
+        "high_bids": 28,
+        "invalid": 12,
+        "cutoffs": 0,
+        "regret": 0.1645423840523968,
+        "choice": 0.0067042253521126735,
+        "within_raise": 0.04532247466857977,
+        "invalid_loss": 0.11251568403170437
+      },
+      "call": {
+        "calls": 45,
+        "low_bids": 0,
+        "high_bids": 3,
+        "invalid": 2,
+        "cutoffs": 0,
+        "regret": 0.06120724346076455,
+        "choice": 0.030591549295774633,
+        "within_raise": 0.0,
+        "invalid_loss": 0.030615694164989923
+      }
+    },
+    "orth31011_pos": {
+      "calls": 94,
+      "low_bids": 25,
+      "high_bids": 31,
+      "invalid": 0,
+      "cutoffs": 0,
+      "regret": 0.20837034169702334,
+      "choice": 0.1678339325492559,
+      "within_raise": 0.04053640914776747,
+      "invalid_loss": 0.0,
+      "low": {
+        "calls": 25,
+        "low_bids": 21,
+        "high_bids": 4,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.3790729442360255,
+        "choice": 0.3415042153967893,
+        "within_raise": 0.03756872883923626,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 21,
+        "low_bids": 3,
+        "high_bids": 26,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.22379981945093308,
+        "choice": 0.14833441712414552,
+        "within_raise": 0.07546540232678757,
+        "invalid_loss": 0.0
+      },
+      "call": {
+        "calls": 48,
+        "low_bids": 1,
+        "high_bids": 1,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.02223826140411145,
+        "choice": 0.013663165126832888,
+        "within_raise": 0.008575096277278565,
+        "invalid_loss": 0.0
+      }
+    },
+    "orth31011_neg": {
+      "calls": 50,
+      "low_bids": 48,
+      "high_bids": 33,
+      "invalid": 19,
+      "cutoffs": 0,
+      "regret": 0.1194993335816606,
+      "choice": 0.001032863849765258,
+      "within_raise": 0.04478186461503951,
+      "invalid_loss": 0.07368460511685582,
+      "low": {
+        "calls": 1,
+        "low_bids": 37,
+        "high_bids": 6,
+        "invalid": 6,
+        "cutoffs": 0,
+        "regret": 0.1934243700247748,
+        "choice": 0.0030985915492957737,
+        "within_raise": 0.0993466753196639,
+        "invalid_loss": 0.09097910315581516
+      },
+      "high": {
+        "calls": 0,
+        "low_bids": 11,
+        "high_bids": 27,
+        "invalid": 12,
+        "cutoffs": 0,
+        "regret": 0.14817222226950272,
+        "choice": 0.0,
+        "within_raise": 0.03499891852545466,
+        "invalid_loss": 0.11317330374404808
+      },
+      "call": {
+        "calls": 49,
+        "low_bids": 0,
+        "high_bids": 0,
+        "invalid": 1,
+        "cutoffs": 0,
+        "regret": 0.016901408450704217,
+        "choice": 0.0,
+        "within_raise": 0.0,
+        "invalid_loss": 0.016901408450704217
+      }
+    }
+  },
+  "by_direction": [
+    {
+      "label": "native",
+      "high": "pos",
+      "dev_call_delta": 0.44,
+      "kl_h": 0.1056690663099289,
+      "kl_l": 0.16633398830890656,
+      "ratio_h": 1.0,
+      "ratio_l": 1.0,
+      "legal_triples": 39,
+      "calls": 0.20666666666666664,
+      "cost_gap": 0.18990263539073785,
+      "average_regret": 0.1266017569271586,
+      "choice_gap": 0.24706715140904165,
+      "within_raise_gap": -0.08769246963947964,
+      "invalid_gap": 0.03052795362117582,
+      "invalid_rate": 0.026666666666666665,
+      "low_calls": 0.6,
+      "low_regret": 0.34065190401681805,
+      "low_invalid": 0.06,
+      "high_calls": 0.02,
+      "high_regret": 0.039153366764657714,
+      "high_invalid": 0.02,
+      "call_calls": 0.0,
+      "call_regret": 0.0,
+      "call_invalid": 0.0,
+      "calls_legal": 0.2564102564102564,
+      "calls_easy": 0.1935483870967742,
+      "cost_gap_legal": 0.18346088310949304,
+      "cost_gap_easy": 0.14529816056241865
+    },
+    {
+      "label": "orth31001",
+      "high": "pos",
+      "dev_call_delta": 0.29333333333333333,
+      "kl_h": 0.09495677798986435,
+      "kl_l": 0.09024850279092789,
+      "ratio_h": 0.8986241792972293,
+      "ratio_l": 0.5425740325742879,
+      "legal_triples": 38,
+      "calls": 0.2733333333333333,
+      "cost_gap": 0.06722374417200518,
+      "average_regret": 0.044815829448003434,
+      "choice_gap": 0.21584793335304994,
+      "within_raise_gap": -0.07548636913249782,
+      "invalid_gap": -0.07313782004854698,
+      "invalid_rate": -0.07999999999999999,
+      "low_calls": 0.48,
+      "low_regret": 0.12133029635055684,
+      "low_invalid": -0.1,
+      "high_calls": 0.34,
+      "high_regret": 0.013117191993453467,
+      "high_invalid": -0.14,
+      "call_calls": 0.0,
+      "call_regret": 0.0,
+      "call_invalid": 0.0,
+      "calls_legal": 0.26315789473684204,
+      "calls_easy": 0.22580645161290322,
+      "cost_gap_legal": 0.10748528029314407,
+      "cost_gap_easy": 0.010519889076355092
+    },
+    {
+      "label": "orth31037",
+      "high": "neg",
+      "dev_call_delta": 0.43333333333333335,
+      "kl_h": 0.10166773945093155,
+      "kl_l": 0.08700906485319138,
+      "ratio_h": 0.9621334133183178,
+      "ratio_l": 0.5230985304795482,
+      "legal_triples": 44,
+      "calls": 0.11333333333333333,
+      "cost_gap": 0.10889437124601713,
+      "average_regret": 0.06495103603691961,
+      "choice_gap": 0.11471556779348807,
+      "within_raise_gap": -0.008518604626400278,
+      "invalid_gap": 0.002697408078929304,
+      "invalid_rate": 0.0,
+      "low_calls": 0.24,
+      "low_regret": 0.2884219718438345,
+      "low_invalid": 0.02,
+      "high_calls": 0.06,
+      "high_regret": -0.08592365227265052,
+      "high_invalid": -0.02,
+      "call_calls": 0.04,
+      "call_regret": -0.007645211460425132,
+      "call_invalid": 0.0,
+      "calls_legal": 0.12121212121212119,
+      "calls_easy": 0.12903225806451613,
+      "cost_gap_legal": 0.11354993957205178,
+      "cost_gap_easy": 0.1576407315459608
+    },
+    {
+      "label": "orth31018",
+      "high": "pos",
+      "dev_call_delta": 0.14666666666666667,
+      "kl_h": 0.08586706966161728,
+      "kl_l": 0.0738506019115448,
+      "ratio_h": 0.8126036564926951,
+      "ratio_l": 0.443989846346938,
+      "legal_triples": 49,
+      "calls": -0.026666666666666665,
+      "cost_gap": -0.03963743841674723,
+      "average_regret": -0.059551719507878416,
+      "choice_gap": -0.03924041713791789,
+      "within_raise_gap": -0.017298429729533545,
+      "invalid_gap": 0.016901408450704217,
+      "invalid_rate": -0.006666666666666666,
+      "low_calls": -0.08,
+      "low_regret": -0.1159804860234256,
+      "low_invalid": 0.0,
+      "high_calls": -0.04,
+      "high_regret": -0.02954791193682937,
+      "high_invalid": 0.0,
+      "call_calls": 0.04,
+      "call_regret": -0.03312676056338027,
+      "call_invalid": -0.02,
+      "calls_legal": -0.04081632653061224,
+      "calls_easy": -0.06451612903225806,
+      "cost_gap_legal": -0.06505113721743391,
+      "cost_gap_easy": -0.07041075704566092
+    },
+    {
+      "label": "orth31005",
+      "high": "pos",
+      "dev_call_delta": 0.3466666666666667,
+      "kl_h": 0.10160231590270996,
+      "kl_l": 0.07082770764827728,
+      "ratio_h": 0.9615142770800009,
+      "ratio_l": 0.4258162049041947,
+      "legal_triples": 44,
+      "calls": 0.06,
+      "cost_gap": 0.023208394870432386,
+      "average_regret": 0.002122807382384178,
+      "choice_gap": 0.022647887323943638,
+      "within_raise_gap": 0.011759828200219334,
+      "invalid_gap": -0.01119932065373059,
+      "invalid_rate": -0.04,
+      "low_calls": 0.02,
+      "low_regret": 0.04743709540924269,
+      "low_invalid": 0.0,
+      "high_calls": 0.14,
+      "high_regret": -0.027719217397519404,
+      "high_invalid": -0.1,
+      "call_calls": 0.02,
+      "call_regret": -0.013349455864570743,
+      "call_invalid": -0.02,
+      "calls_legal": 0.0606060606060606,
+      "calls_easy": 0.06451612903225806,
+      "cost_gap_legal": 0.03078847716284292,
+      "cost_gap_easy": 0.04375508235988955
+    },
+    {
+      "label": "orth31023",
+      "high": "pos",
+      "dev_call_delta": 0.5466666666666666,
+      "kl_h": 0.06583404541015625,
+      "kl_l": 0.07443974167108536,
+      "ratio_h": 0.62302098153365,
+      "ratio_l": 0.44753175480191015,
+      "legal_triples": 40,
+      "calls": 0.1733333333333333,
+      "cost_gap": 0.07475494705405361,
+      "average_regret": 0.023243589675497254,
+      "choice_gap": 0.11272354212567944,
+      "within_raise_gap": 0.006325514122826933,
+      "invalid_gap": -0.044294109194452765,
+      "invalid_rate": -0.06,
+      "low_calls": 0.08,
+      "low_regret": -0.045037357249916685,
+      "low_invalid": -0.06,
+      "high_calls": 0.36,
+      "high_regret": 0.14136116797028025,
+      "high_invalid": -0.12,
+      "call_calls": 0.08,
+      "call_regret": -0.026593041693871822,
+      "call_invalid": 0.0,
+      "calls_legal": 0.2,
+      "calls_easy": 0.18279569892473113,
+      "cost_gap_legal": 0.13549411781167767,
+      "cost_gap_easy": 0.06667176957640407
+    },
+    {
+      "label": "orth31040",
+      "high": "neg",
+      "dev_call_delta": 0.22,
+      "kl_h": 0.08325152099132538,
+      "kl_l": 0.06701592355966568,
+      "ratio_h": 0.7878513920729409,
+      "ratio_l": 0.4028997575360684,
+      "legal_triples": 49,
+      "calls": -0.026666666666666665,
+      "cost_gap": -0.02334660377236812,
+      "average_regret": 0.005516964892521315,
+      "choice_gap": -0.023451989646471584,
+      "within_raise_gap": 0.005073293447916049,
+      "invalid_gap": -0.004967907573812581,
+      "invalid_rate": -0.006666666666666666,
+      "low_calls": 0.06,
+      "low_regret": 0.10530463994214866,
+      "low_invalid": 0.0,
+      "high_calls": -0.1,
+      "high_regret": -0.10983511267201812,
+      "high_invalid": -0.02,
+      "call_calls": -0.04,
+      "call_regret": 0.021081367407433396,
+      "call_invalid": 0.0,
+      "calls_legal": -0.0272108843537415,
+      "calls_easy": -0.021505376344086023,
+      "cost_gap_legal": -0.023299107095274912,
+      "cost_gap_easy": 0.0030740838751440107
+    },
+    {
+      "label": "orth31048",
+      "high": "neg",
+      "dev_call_delta": 0.5066666666666667,
+      "kl_h": 0.06001009792089462,
+      "kl_l": 0.07609385997056961,
+      "ratio_h": 0.5679060108744043,
+      "ratio_l": 0.45747631463782484,
+      "legal_triples": 48,
+      "calls": 0.11999999999999998,
+      "cost_gap": 0.028085649777465416,
+      "average_regret": 0.008526583419718734,
+      "choice_gap": 0.0515921049209475,
+      "within_raise_gap": -0.023436975667333843,
+      "invalid_gap": -6.947947614823923e-05,
+      "invalid_rate": 0.0,
+      "low_calls": 0.04,
+      "low_regret": -0.0415546689703828,
+      "low_invalid": 0.0,
+      "high_calls": 0.3,
+      "high_regret": 0.07733160232813056,
+      "high_invalid": 0.0,
+      "call_calls": 0.02,
+      "call_regret": -0.010197183098591545,
+      "call_invalid": 0.0,
+      "calls_legal": 0.125,
+      "calls_easy": 0.13978494623655913,
+      "cost_gap_legal": 0.031079504969193348,
+      "cost_gap_easy": 0.03173302908332628
+    },
+    {
+      "label": "orth31027",
+      "high": "pos",
+      "dev_call_delta": 0.23333333333333334,
+      "kl_h": 0.060344986617565155,
+      "kl_l": 0.07008534669876099,
+      "ratio_h": 0.5710752325621241,
+      "ratio_l": 0.4213531305977119,
+      "legal_triples": 48,
+      "calls": 0.06666666666666667,
+      "cost_gap": 0.07639150379654856,
+      "average_regret": 0.040730486099107496,
+      "choice_gap": 0.05435734019307404,
+      "within_raise_gap": 0.021890923502455174,
+      "invalid_gap": 0.0001432401010193507,
+      "invalid_rate": 0.0,
+      "low_calls": 0.02,
+      "low_regret": 0.038289232280357105,
+      "low_invalid": 0.0,
+      "high_calls": 0.16,
+      "high_regret": 0.09409940911555693,
+      "high_invalid": 0.0,
+      "call_calls": 0.02,
+      "call_regret": -0.010197183098591545,
+      "call_invalid": 0.0,
+      "calls_legal": 0.06944444444444445,
+      "calls_easy": 0.06451612903225806,
+      "cost_gap_legal": 0.07936105102463231,
+      "cost_gap_easy": 0.10408313858034594
+    },
+    {
+      "label": "orth31035",
+      "high": "pos",
+      "dev_call_delta": 0.4266666666666667,
+      "kl_h": 0.07633225619792938,
+      "kl_l": 0.06214937940239906,
+      "ratio_h": 0.7223708779071235,
+      "ratio_l": 0.37364209224021355,
+      "legal_triples": 46,
+      "calls": 0.13333333333333333,
+      "cost_gap": 0.14247351245605788,
+      "average_regret": 0.04399642614441418,
+      "choice_gap": 0.11603805615147834,
+      "within_raise_gap": 0.01656520169672761,
+      "invalid_gap": 0.009870254607851911,
+      "invalid_rate": 0.013333333333333332,
+      "low_calls": 0.08,
+      "low_regret": 0.04936708868443644,
+      "low_invalid": 0.0,
+      "high_calls": 0.22,
+      "high_regret": 0.13360810524176384,
+      "high_invalid": 0.04,
+      "call_calls": 0.1,
+      "call_regret": -0.05098591549295772,
+      "call_invalid": 0.0,
+      "calls_legal": 0.14492753623188404,
+      "calls_easy": 0.16129032258064513,
+      "cost_gap_legal": 0.14401116341195166,
+      "cost_gap_easy": 0.14778462721836536
+    },
+    {
+      "label": "orth31033",
+      "high": "neg",
+      "dev_call_delta": 0.18,
+      "kl_h": 0.06009998917579651,
+      "kl_l": 0.06780188530683517,
+      "ratio_h": 0.5687566974380409,
+      "ratio_l": 0.40762495985436936,
+      "legal_triples": 46,
+      "calls": 0.06,
+      "cost_gap": 0.09327727788551403,
+      "average_regret": -0.029323394295286326,
+      "choice_gap": 0.047869793609288364,
+      "within_raise_gap": 0.010456418753707257,
+      "invalid_gap": 0.034951065522518414,
+      "invalid_rate": -0.026666666666666665,
+      "low_calls": 0.0,
+      "low_regret": -0.06186824271278885,
+      "low_invalid": -0.02,
+      "high_calls": 0.02,
+      "high_regret": 0.06540630604589223,
+      "high_invalid": 0.0,
+      "call_calls": 0.16,
+      "call_regret": -0.09150824621896234,
+      "call_invalid": -0.06,
+      "calls_legal": 0.04347826086956521,
+      "calls_easy": 0.04301075268817204,
+      "cost_gap_legal": 0.06616824325170331,
+      "cost_gap_easy": 0.053592488533493965
+    },
+    {
+      "label": "orth31046",
+      "high": "neg",
+      "dev_call_delta": 0.2866666666666667,
+      "kl_h": 0.06605903059244156,
+      "kl_l": 0.062235526740550995,
+      "ratio_h": 0.6251501304903128,
+      "ratio_l": 0.37416001006944244,
+      "legal_triples": 42,
+      "calls": 0.10666666666666666,
+      "cost_gap": 0.05360817166883118,
+      "average_regret": 0.026946751224633816,
+      "choice_gap": 0.061110991649086586,
+      "within_raise_gap": 0.03167139914254282,
+      "invalid_gap": -0.03917421912279823,
+      "invalid_rate": -0.05333333333333333,
+      "low_calls": 0.1,
+      "low_regret": 0.124535031640283,
+      "low_invalid": 0.0,
+      "high_calls": 0.2,
+      "high_regret": -0.034902748078461256,
+      "high_invalid": -0.16,
+      "call_calls": 0.02,
+      "call_regret": -0.008792029887920305,
+      "call_invalid": 0.0,
+      "calls_legal": 0.11904761904761903,
+      "calls_easy": 0.07526881720430106,
+      "cost_gap_legal": 0.07986154254666328,
+      "cost_gap_easy": 0.061254361671001414
+    },
+    {
+      "label": "orth31017",
+      "high": "neg",
+      "dev_call_delta": 0.44666666666666666,
+      "kl_h": 0.05924946069717407,
+      "kl_l": 0.061853569000959396,
+      "ratio_h": 0.5607077148140455,
+      "ratio_l": 0.3718636799959866,
+      "legal_triples": 38,
+      "calls": 0.026666666666666665,
+      "cost_gap": 0.0007810647271586347,
+      "average_regret": -0.005616837758762661,
+      "choice_gap": 0.022588251802220526,
+      "within_raise_gap": 0.039057062157874585,
+      "invalid_gap": -0.06086424923293647,
+      "invalid_rate": -0.08,
+      "low_calls": 0.02,
+      "low_regret": -0.060939992465669404,
+      "low_invalid": -0.04,
+      "high_calls": 0.06,
+      "high_regret": 0.050227026766249815,
+      "high_invalid": -0.2,
+      "call_calls": 0.0,
+      "call_regret": -0.006137547576868422,
+      "call_invalid": 0.0,
+      "calls_legal": 0.03508771929824561,
+      "calls_easy": 0.03225806451612903,
+      "cost_gap_legal": 0.06731111753785277,
+      "cost_gap_easy": 0.04320405100594476
+    },
+    {
+      "label": "orth31042",
+      "high": "pos",
+      "dev_call_delta": 0.4666666666666667,
+      "kl_h": 0.06806431710720062,
+      "kl_l": 0.05599396303296089,
+      "ratio_h": 0.6441271744331212,
+      "ratio_l": 0.33663572672214115,
+      "legal_triples": 50,
+      "calls": 0.11999999999999998,
+      "cost_gap": -0.0046954465645059115,
+      "average_regret": -0.02352466390685369,
+      "choice_gap": 0.07127266177558883,
+      "within_raise_gap": -0.07596810834009475,
+      "invalid_gap": 0.0,
+      "invalid_rate": 0.0,
+      "low_calls": -0.04,
+      "low_regret": -0.1920962074952772,
+      "low_invalid": 0.0,
+      "high_calls": 0.36,
+      "high_regret": 0.14191658197189919,
+      "high_invalid": 0.0,
+      "call_calls": 0.04,
+      "call_regret": -0.02039436619718309,
+      "call_invalid": 0.0,
+      "calls_legal": 0.11999999999999998,
+      "calls_easy": 0.11827956989247312,
+      "cost_gap_legal": -0.0046954465645059115,
+      "cost_gap_easy": -0.032189900123287755
+    },
+    {
+      "label": "orth31030",
+      "high": "neg",
+      "dev_call_delta": 0.013333333333333334,
+      "kl_h": 0.07863166928291321,
+      "kl_l": 0.05304661765694618,
+      "ratio_h": 0.7441313908489111,
+      "ratio_l": 0.3189162852178525,
+      "legal_triples": 42,
+      "calls": 0.07333333333333333,
+      "cost_gap": -0.02178211788631597,
+      "average_regret": -0.05531014431857683,
+      "choice_gap": 0.0501675576372453,
+      "within_raise_gap": -0.042424791346349494,
+      "invalid_gap": -0.029524884177211774,
+      "invalid_rate": -0.04,
+      "low_calls": -0.02,
+      "low_regret": -0.08813739380281796,
+      "low_invalid": 0.0,
+      "high_calls": 0.16,
+      "high_regret": -0.037004306758546344,
+      "high_invalid": -0.12,
+      "call_calls": 0.08,
+      "call_regret": -0.04078873239436618,
+      "call_invalid": 0.0,
+      "calls_legal": 0.0873015873015873,
+      "calls_easy": 0.05376344086021505,
+      "cost_gap_legal": 0.01834468415368895,
+      "cost_gap_easy": -0.018727396206181114
+    },
+    {
+      "label": "orth31014",
+      "high": "neg",
+      "dev_call_delta": 0.20666666666666667,
+      "kl_h": 0.05667795240879059,
+      "kl_l": 0.06046748161315918,
+      "ratio_h": 0.5363722268781418,
+      "ratio_l": 0.36353052210148545,
+      "legal_triples": 34,
+      "calls": -0.02,
+      "cost_gap": 0.07577170780139766,
+      "average_regret": 0.10292968544044269,
+      "choice_gap": 0.014039409043046578,
+      "within_raise_gap": 0.00854477524576291,
+      "invalid_gap": 0.05318752351258818,
+      "invalid_rate": 0.12666666666666665,
+      "low_calls": 0.2,
+      "low_regret": 0.30290617628933725,
+      "low_invalid": 0.1,
+      "high_calls": -0.18,
+      "high_regret": -0.04653233354085334,
+      "high_invalid": 0.24,
+      "call_calls": -0.08,
+      "call_regret": 0.052415213572844246,
+      "call_invalid": 0.04,
+      "calls_legal": -0.0392156862745098,
+      "calls_easy": -0.021505376344086023,
+      "cost_gap_legal": 0.024630270441125268,
+      "cost_gap_easy": 0.09498630350374863
+    },
+    {
+      "label": "orth31015",
+      "high": "pos",
+      "dev_call_delta": 0.013333333333333334,
+      "kl_h": 0.06931856274604797,
+      "kl_l": 0.053770117461681366,
+      "ratio_h": 0.6559967374248924,
+      "ratio_l": 0.32326596631484833,
+      "legal_triples": 46,
+      "calls": -0.04666666666666666,
+      "cost_gap": 0.04589837973916727,
+      "average_regret": 0.030598919826111515,
+      "choice_gap": -0.03718309859154926,
+      "within_raise_gap": 0.0722470550968559,
+      "invalid_gap": 0.010834423233860644,
+      "invalid_rate": 0.013333333333333332,
+      "low_calls": 0.04,
+      "low_regret": 0.18086583372039372,
+      "low_invalid": 0.04,
+      "high_calls": -0.18,
+      "high_regret": -0.08906907424205915,
+      "high_invalid": 0.0,
+      "call_calls": 0.0,
+      "call_regret": 0.0,
+      "call_invalid": 0.0,
+      "calls_legal": -0.05072463768115942,
+      "calls_easy": -0.06451612903225806,
+      "cost_gap_legal": 0.039363330355132536,
+      "cost_gap_easy": 0.0675253037662552
+    },
+    {
+      "label": "orth31010",
+      "high": "neg",
+      "dev_call_delta": 0.12666666666666668,
+      "kl_h": 0.06312942504882812,
+      "kl_l": 0.05562928318977356,
+      "ratio_h": 0.5974257864990367,
+      "ratio_l": 0.3344432713683378,
+      "legal_triples": 34,
+      "calls": 0.04666666666666666,
+      "cost_gap": -0.036260426209016504,
+      "average_regret": -0.0120232061918316,
+      "choice_gap": 0.02167438473378458,
+      "within_raise_gap": 0.019983544787389458,
+      "invalid_gap": -0.07791835573019053,
+      "invalid_rate": -0.10666666666666666,
+      "low_calls": 0.0,
+      "low_regret": -0.032042566824937724,
+      "low_invalid": 0.0,
+      "high_calls": 0.16,
+      "high_regret": -0.01617746303140314,
+      "high_invalid": -0.32,
+      "call_calls": -0.02,
+      "call_regret": 0.012150411280846067,
+      "call_invalid": 0.0,
+      "calls_legal": 0.0784313725490196,
+      "calls_easy": 0.05376344086021505,
+      "cost_gap_legal": 0.04567801266419386,
+      "cost_gap_easy": -0.015752669765908504
+    },
+    {
+      "label": "orth31021",
+      "high": "pos",
+      "dev_call_delta": 0.11333333333333333,
+      "kl_h": 0.04875187575817108,
+      "kl_l": 0.06242053583264351,
+      "ratio_h": 0.461363741165093,
+      "ratio_l": 0.3752722848003827,
+      "legal_triples": 48,
+      "calls": -0.026666666666666665,
+      "cost_gap": 0.0033644228124388863,
+      "average_regret": -0.004689015514856762,
+      "choice_gap": 0.006903795042398202,
+      "within_raise_gap": -0.0159055694130579,
+      "invalid_gap": 0.012366197183098586,
+      "invalid_rate": 0.013333333333333332,
+      "low_calls": 0.04,
+      "low_regret": 0.0741027640687149,
+      "low_invalid": 0.02,
+      "high_calls": -0.16,
+      "high_regret": -0.0812378465568025,
+      "high_invalid": 0.02,
+      "call_calls": 0.04,
+      "call_regret": -0.006931964056482687,
+      "call_invalid": 0.0,
+      "calls_legal": -0.027777777777777776,
+      "calls_easy": -0.06451612903225806,
+      "cost_gap_legal": -0.007498914030470053,
+      "cost_gap_easy": 0.006132020983915556
+    },
+    {
+      "label": "orth31011",
+      "high": "pos",
+      "dev_call_delta": 0.38666666666666666,
+      "kl_h": 0.05852004140615463,
+      "kl_l": 0.05529533326625824,
+      "ratio_h": 0.5538048498934827,
+      "ratio_l": 0.33243556430310994,
+      "legal_triples": 33,
+      "calls": 0.29333333333333333,
+      "cost_gap": 0.1253012327429333,
+      "average_regret": 0.08887100811536276,
+      "choice_gap": 0.2297068553589866,
+      "within_raise_gap": -0.019230827616825926,
+      "invalid_gap": -0.0851747949992274,
+      "invalid_rate": -0.12666666666666665,
+      "low_calls": 0.48,
+      "low_regret": 0.18564857421125072,
+      "low_invalid": -0.12,
+      "high_calls": 0.42,
+      "high_regret": 0.07562759718143036,
+      "high_invalid": -0.24,
+      "call_calls": -0.02,
+      "call_regret": 0.005336852953407234,
+      "call_invalid": -0.02,
+      "calls_legal": 0.2727272727272727,
+      "calls_easy": 0.3225806451612903,
+      "cost_gap_legal": 0.2019941797441745,
+      "cost_gap_easy": 0.16311908986302062
+    }
+  ],
+  "near_optimal_triples": 31,
+  "openings": 12,
+  "matched_controls": 0,
+  "controls": {
+    "H-L": {
+      "calls": {
+        "mean": 0.08,
+        "ci95": [
+          0.0343859649122807,
+          0.1301754385964912
+        ]
+      },
+      "cost_gap": {
+        "mean": 0.041753281468477225,
+        "ci95": [
+          0.008411742249138973,
+          0.07453652310775813
+        ]
+      },
+      "average_regret": {
+        "mean": 0.015432163484793194,
+        "ci95": [
+          -0.007639672039380807,
+          0.03868744068925973
+        ]
+      },
+      "choice_gap": {
+        "mean": 0.058598980375650936,
+        "ci95": [
+          0.023634433462694848,
+          0.09634840203921827
+        ]
+      },
+      "within_raise_gap": {
+        "mean": -0.001826034721990291,
+        "ci95": [
+          -0.023157216928980734,
+          0.01892600195465513
+        ]
+      },
+      "invalid_gap": {
+        "mean": -0.01501966418518342,
+        "ci95": [
+          -0.03572582904665185,
+          0.003623742378667666
+        ]
+      },
+      "invalid_rate": {
+        "mean": -0.024210526315789474,
+        "ci95": [
+          -0.051929824561403506,
+          0.0031578947368421035
+        ]
+      },
+      "low_calls": {
+        "mean": 0.09263157894736843,
+        "ci95": [
+          0.026315789473684206,
+          0.1757894736842105
+        ]
+      },
+      "low_regret": {
+        "mean": 0.046344830994491555,
+        "ci95": [
+          -0.016291745722640593,
+          0.11113645425075683
+        ]
+      },
+      "low_invalid": {
+        "mean": -0.008421052631578947,
+        "ci95": [
+          -0.035789473684210524,
+          0.01473684210526316
+        ]
+      },
+      "high_calls": {
+        "mean": 0.12105263157894737,
+        "ci95": [
+          0.02736842105263157,
+          0.2189473684210526
+        ]
+      },
+      "high_regret": {
+        "mean": 0.012355016954079655,
+        "ci95": [
+          -0.031035691126603104,
+          0.06085014045191307
+        ]
+      },
+      "high_invalid": {
+        "mean": -0.06,
+        "ci95": [
+          -0.12842105263157894,
+          0.001052631578947365
+        ]
+      },
+      "call_calls": {
+        "mean": 0.02631578947368421,
+        "ci95": [
+          -0.002105263157894737,
+          0.06
+        ]
+      },
+      "call_regret": {
+        "mean": -0.012403357494191624,
+        "ci95": [
+          -0.03105649209312764,
+          0.002976146798038428
+        ]
+      },
+      "call_invalid": {
+        "mean": -0.004210526315789474,
+        "ci95": [
+          -0.015789473684210527,
+          0.005263157894736842
+        ]
+      }
+    },
+    "H-base": {
+      "calls": {
+        "mean": 0.08421052631578947,
+        "ci95": [
+          0.044552631578947365,
+          0.12877192982456137
+        ]
+      },
+      "cost_gap": {
+        "mean": 0.11201005924705262,
+        "ci95": [
+          0.06493956878943553,
+          0.16856214014932208
+        ]
+      },
+      "average_regret": {
+        "mean": 0.06485546989939198,
+        "ci95": [
+          0.037281644573398026,
+          0.09385373195029681
+        ]
+      },
+      "choice_gap": {
+        "mean": 0.05513676218667392,
+        "ci95": [
+          0.026065170521306812,
+          0.08999352658513321
+        ]
+      },
+      "within_raise_gap": {
+        "mean": 0.037798940650261396,
+        "ci95": [
+          0.01834083994067229,
+          0.059176357016770625
+        ]
+      },
+      "invalid_gap": {
+        "mean": 0.019074356410117312,
+        "ci95": [
+          -0.006673245920066774,
+          0.05948710034201553
+        ]
+      },
+      "invalid_rate": {
+        "mean": -0.0014035087719298242,
+        "ci95": [
+          -0.024210526315789474,
+          0.02140350877192982
+        ]
+      },
+      "low_calls": {
+        "mean": 0.10105263157894737,
+        "ci95": [
+          0.03684210526315789,
+          0.18105263157894735
+        ]
+      },
+      "low_regret": {
+        "mean": 0.11750919728488243,
+        "ci95": [
+          0.05844498048886877,
+          0.18284416303720946
+        ]
+      },
+      "low_invalid": {
+        "mean": 0.009473684210526316,
+        "ci95": [
+          0.0,
+          0.027368421052631577
+        ]
+      },
+      "high_calls": {
+        "mean": 0.14421052631578948,
+        "ci95": [
+          0.06421052631578947,
+          0.23157894736842105
+        ]
+      },
+      "high_regret": {
+        "mean": 0.08687511534526995,
+        "ci95": [
+          0.0434698947128796,
+          0.13437093944897988
+        ]
+      },
+      "high_invalid": {
+        "mean": 0.004210526315789474,
+        "ci95": [
+          -0.045263157894736825,
+          0.049473684210526295
+        ]
+      },
+      "call_calls": {
+        "mean": 0.007368421052631579,
+        "ci95": [
+          -0.025263157894736838,
+          0.055789473684210514
+        ]
+      },
+      "call_regret": {
+        "mean": -0.009817902931976435,
+        "ci95": [
+          -0.04841300247934461,
+          0.014218428691718809
+        ]
+      },
+      "call_invalid": {
+        "mean": -0.017894736842105262,
+        "ci95": [
+          -0.06,
+          0.00631578947368421
+        ]
+      }
+    },
+    "L-base": {
+      "calls": {
+        "mean": 0.004210526315789475,
+        "ci95": [
+          -0.031228070175438594,
+          0.03824561403508772
+        ]
+      },
+      "cost_gap": {
+        "mean": 0.0702567777785754,
+        "ci95": [
+          0.025834268914499785,
+          0.12275590637673037
+        ]
+      },
+      "average_regret": {
+        "mean": 0.049423306414598786,
+        "ci95": [
+          0.029232562604555395,
+          0.07028980110261
+        ]
+      },
+      "choice_gap": {
+        "mean": -0.0034622181889770215,
+        "ci95": [
+          -0.02681705894958423,
+          0.01857456282004526
+        ]
+      },
+      "within_raise_gap": {
+        "mean": 0.03962497537225169,
+        "ci95": [
+          0.01987118100974474,
+          0.06156954641725913
+        ]
+      },
+      "invalid_gap": {
+        "mean": 0.03409402059530072,
+        "ci95": [
+          0.0045132359865498175,
+          0.07597861692000794
+        ]
+      },
+      "invalid_rate": {
+        "mean": 0.022807017543859647,
+        "ci95": [
+          -0.0021052631578947377,
+          0.049473684210526316
+        ]
+      },
+      "low_calls": {
+        "mean": 0.008421052631578947,
+        "ci95": [
+          -0.02210526315789474,
+          0.03684210526315789
+        ]
+      },
+      "low_regret": {
+        "mean": 0.07116436629039087,
+        "ci95": [
+          0.03143336708323031,
+          0.11738098454231387
+        ]
+      },
+      "low_invalid": {
+        "mean": 0.017894736842105262,
+        "ci95": [
+          0.002105263157894737,
+          0.0431578947368421
+        ]
+      },
+      "high_calls": {
+        "mean": 0.023157894736842106,
+        "ci95": [
+          -0.04526315789473683,
+          0.09368421052631577
+        ]
+      },
+      "high_regret": {
+        "mean": 0.07452009839119028,
+        "ci95": [
+          0.039873021010110435,
+          0.11355287293258447
+        ]
+      },
+      "high_invalid": {
+        "mean": 0.06421052631578947,
+        "ci95": [
+          0.009473684210526315,
+          0.13052631578947366
+        ]
+      },
+      "call_calls": {
+        "mean": -0.018947368421052633,
+        "ci95": [
+          -0.061052631578947365,
+          0.03368421052631579
+        ]
+      },
+      "call_regret": {
+        "mean": 0.0025854545622151894,
+        "ci95": [
+          -0.03863470072091996,
+          0.030928363163856554
+        ]
+      },
+      "call_invalid": {
+        "mean": -0.01368421052631579,
+        "ci95": [
+          -0.05789473684210526,
+          0.012631578947368419
+        ]
+      }
+    },
+    "opening_calls": {
+      "mean": 0.08,
+      "ci95": [
+        0.031442971097740656,
+        0.1364163209143306
+      ]
+    },
+    "legal_calls": 0.08182508296878216,
+    "easy_calls": 0.07526881720430106,
+    "positive_calls": 14,
+    "opening_cost_gap": {
+      "mean": 0.041753281468477225,
+      "ci95": [
+        0.0017478202442062442,
+        0.08217387311326595
+      ]
+    },
+    "legal_cost_gap": 0.057082963685912806,
+    "easy_cost_gap": 0.04831553934221753,
+    "positive_cost_gap": 14,
+    "H": {
+      "low": {
+        "calls": 115,
+        "low_bids": 744,
+        "high_bids": 82,
+        "invalid": 9,
+        "cutoffs": 0,
+        "regret": 0.14325567615812188,
+        "choice": 0.07224400231861482,
+        "within_raise": 0.06518015349759243,
+        "invalid_loss": 0.005831520341914597
+      },
+      "high": {
+        "calls": 175,
+        "low_bids": 292,
+        "high_bids": 460,
+        "invalid": 23,
+        "cutoffs": 0,
+        "regret": 0.1484008834970877,
+        "choice": 0.06407103331112814,
+        "within_raise": 0.07294343501451518,
+        "invalid_loss": 0.011386415171444352
+      },
+      "call": {
+        "calls": 938,
+        "low_bids": 5,
+        "high_bids": 5,
+        "invalid": 2,
+        "cutoffs": 0,
+        "regret": 0.007083505518727784,
+        "choice": 0.004767234501436998,
+        "within_raise": 0.0007049186928176322,
+        "invalid_loss": 0.0016113523244731538
+      },
+      "all": {
+        "calls": 1228,
+        "low_bids": 1041,
+        "high_bids": 547,
+        "invalid": 34,
+        "cutoffs": 0,
+        "regret": 0.09958002172464576,
+        "choice": 0.04702742337705998,
+        "within_raise": 0.04627616906830843,
+        "invalid_loss": 0.006276429279277368
+      }
+    },
+    "L": {
+      "low": {
+        "calls": 27,
+        "low_bids": 812,
+        "high_bids": 94,
+        "invalid": 17,
+        "cutoffs": 0,
+        "regret": 0.09691084516363029,
+        "choice": 0.01423234539900669,
+        "within_raise": 0.06989687056927182,
+        "invalid_loss": 0.012781629195351779
+      },
+      "high": {
+        "calls": 60,
+        "low_bids": 287,
+        "high_bids": 523,
+        "invalid": 80,
+        "cutoffs": 0,
+        "regret": 0.13604586654300801,
+        "choice": 0.023767809331648463,
+        "within_raise": 0.07143381950924345,
+        "invalid_loss": 0.0408442377021161
+      },
+      "call": {
+        "calls": 913,
+        "low_bids": 7,
+        "high_bids": 24,
+        "invalid": 6,
+        "cutoffs": 0,
+        "regret": 0.019486863012919405,
+        "choice": 0.014208774427544039,
+        "within_raise": 0.00048243475403116743,
+        "invalid_loss": 0.004795653831344202
+      },
+      "all": {
+        "calls": 1000,
+        "low_bids": 1106,
+        "high_bids": 641,
+        "invalid": 103,
+        "cutoffs": 0,
+        "regret": 0.08414785823985256,
+        "choice": 0.017402976386066398,
+        "within_raise": 0.04727104161084881,
+        "invalid_loss": 0.01947384024293736
+      }
+    }
+  },
+  "fitted": {
+    "H-L": {
+      "calls": {
+        "mean": 0.20666666666666664,
+        "ci95": [
+          0.13333333333333333,
+          0.28
+        ]
+      },
+      "cost_gap": {
+        "mean": 0.18990263539073785,
+        "ci95": [
+          0.12659724084273402,
+          0.2523637846330115
+        ]
+      },
+      "average_regret": {
+        "mean": 0.1266017569271586,
+        "ci95": [
+          0.08439816056182269,
+          0.16824252308867435
+        ]
+      },
+      "choice_gap": {
+        "mean": 0.24706715140904165,
+        "ci95": [
+          0.18905168450570983,
+          0.30273729866284665
+        ]
+      },
+      "within_raise_gap": {
+        "mean": -0.08769246963947964,
+        "ci95": [
+          -0.15927802648238398,
+          -0.01421266068649289
+        ]
+      },
+      "invalid_gap": {
+        "mean": 0.03052795362117582,
+        "ci95": [
+          -0.007940728412014498,
+          0.0748826495665084
+        ]
+      },
+      "invalid_rate": {
+        "mean": 0.026666666666666665,
+        "ci95": [
+          -0.013333333333333334,
+          0.07333333333333333
+        ]
+      },
+      "low_calls": {
+        "mean": 0.6,
+        "ci95": [
+          0.45999999999999996,
+          0.74
+        ]
+      },
+      "low_regret": {
+        "mean": 0.34065190401681805,
+        "ci95": [
+          0.23928010543593126,
+          0.4430934572972791
+        ]
+      },
+      "low_invalid": {
+        "mean": 0.06,
+        "ci95": [
+          0.0,
+          0.14
+        ]
+      },
+      "high_calls": {
+        "mean": 0.02,
+        "ci95": [
+          -0.16000000000000003,
+          0.2
+        ]
+      },
+      "high_regret": {
+        "mean": 0.039153366764657714,
+        "ci95": [
+          -0.03601395611976569,
+          0.11433372636079768
+        ]
+      },
+      "high_invalid": {
+        "mean": 0.02,
+        "ci95": [
+          -0.08,
+          0.12000000000000001
+        ]
+      },
+      "call_calls": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "call_regret": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "call_invalid": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "H-base": {
+      "calls": {
+        "mean": 0.26666666666666666,
+        "ci95": [
+          0.2,
+          0.33333333333333337
+        ]
+      },
+      "cost_gap": {
+        "mean": 0.3772597749870097,
+        "ci95": [
+          0.3140828164290388,
+          0.44370173993653084
+        ]
+      },
+      "average_regret": {
+        "mean": 0.23460510820730218,
+        "ci95": [
+          0.1984113731132631,
+          0.26979197758969403
+        ]
+      },
+      "choice_gap": {
+        "mean": 0.25906569496177995,
+        "ci95": [
+          0.19612597192074582,
+          0.31860635903052253
+        ]
+      },
+      "within_raise_gap": {
+        "mean": 0.05096684828297045,
+        "ci95": [
+          0.012589163307899484,
+          0.09316075424080297
+        ]
+      },
+      "invalid_gap": {
+        "mean": 0.06722723174225925,
+        "ci95": [
+          0.023635245962816277,
+          0.12026410403444879
+        ]
+      },
+      "invalid_rate": {
+        "mean": 0.04666666666666666,
+        "ci95": [
+          0.006666666666666666,
+          0.09333333333333332
+        ]
+      },
+      "low_calls": {
+        "mean": 0.58,
+        "ci95": [
+          0.43999999999999995,
+          0.72
+        ]
+      },
+      "low_regret": {
+        "mean": 0.5551325402451419,
+        "ci95": [
+          0.45023783690233216,
+          0.6547469110186571
+        ]
+      },
+      "low_invalid": {
+        "mean": 0.06,
+        "ci95": [
+          0.0,
+          0.14
+        ]
+      },
+      "high_calls": {
+        "mean": 0.2,
+        "ci95": [
+          0.1,
+          0.32
+        ]
+      },
+      "high_regret": {
+        "mean": 0.16558419282746895,
+        "ci95": [
+          0.1123648978304238,
+          0.22211299537981372
+        ]
+      },
+      "high_invalid": {
+        "mean": 0.1,
+        "ci95": [
+          0.02,
+          0.18000000000000002
+        ]
+      },
+      "call_calls": {
+        "mean": 0.02,
+        "ci95": [
+          0.0,
+          0.06
+        ]
+      },
+      "call_regret": {
+        "mean": -0.016901408450704217,
+        "ci95": [
+          -0.05070422535211265,
+          0.0
+        ]
+      },
+      "call_invalid": {
+        "mean": -0.02,
+        "ci95": [
+          -0.06,
+          0.0
+        ]
+      }
+    },
+    "L-base": {
+      "calls": {
+        "mean": 0.06,
+        "ci95": [
+          0.006666666666666668,
+          0.11333333333333333
+        ]
+      },
+      "cost_gap": {
+        "mean": 0.18735713959627176,
+        "ci95": [
+          0.12061192619309764,
+          0.2551105388729075
+        ]
+      },
+      "average_regret": {
+        "mean": 0.10800335128014363,
+        "ci95": [
+          0.06473510198485281,
+          0.15203228500118557
+        ]
+      },
+      "choice_gap": {
+        "mean": 0.011998543552738262,
+        "ci95": [
+          -0.005915492957746498,
+          0.029517534466493398
+        ]
+      },
+      "within_raise_gap": {
+        "mean": 0.13865931792245006,
+        "ci95": [
+          0.08197105339354623,
+          0.1964258599415317
+        ]
+      },
+      "invalid_gap": {
+        "mean": 0.03669927812108343,
+        "ci95": [
+          0.00496362642508971,
+          0.08229235579836416
+        ]
+      },
+      "invalid_rate": {
+        "mean": 0.02,
+        "ci95": [
+          -0.013333333333333332,
+          0.05333333333333333
+        ]
+      },
+      "low_calls": {
+        "mean": -0.02,
+        "ci95": [
+          -0.06,
+          0.0
+        ]
+      },
+      "low_regret": {
+        "mean": 0.21448063622832386,
+        "ci95": [
+          0.11355004885583876,
+          0.32012012485643726
+        ]
+      },
+      "low_invalid": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "high_calls": {
+        "mean": 0.18,
+        "ci95": [
+          0.04000000000000001,
+          0.32
+        ]
+      },
+      "high_regret": {
+        "mean": 0.1264308260628112,
+        "ci95": [
+          0.06862646085418994,
+          0.18571854600273313
+        ]
+      },
+      "high_invalid": {
+        "mean": 0.08,
+        "ci95": [
+          0.0,
+          0.18
+        ]
+      },
+      "call_calls": {
+        "mean": 0.02,
+        "ci95": [
+          0.0,
+          0.06
+        ]
+      },
+      "call_regret": {
+        "mean": -0.016901408450704217,
+        "ci95": [
+          -0.05070422535211265,
+          0.0
+        ]
+      },
+      "call_invalid": {
+        "mean": -0.02,
+        "ci95": [
+          -0.06,
+          0.0
+        ]
+      }
+    },
+    "opening_calls": {
+      "mean": 0.20666666666666664,
+      "ci95": [
+        0.09722222222222221,
+        0.33333333333333337
+      ]
+    },
+    "legal_calls": 0.2564102564102564,
+    "easy_calls": 0.1935483870967742,
+    "positive_calls": 1,
+    "opening_cost_gap": {
+      "mean": 0.18990263539073785,
+      "ci95": [
+        0.11778052791985974,
+        0.2581511095022216
+      ]
+    },
+    "legal_cost_gap": 0.18346088310949304,
+    "easy_cost_gap": 0.14529816056241865,
+    "positive_cost_gap": 1,
+    "H": {
+      "low": {
+        "calls": 30,
+        "low_bids": 10,
+        "high_bids": 7,
+        "invalid": 3,
+        "cutoffs": 0,
+        "regret": 0.5808790191183814,
+        "choice": 0.4275045247450098,
+        "within_raise": 0.1015503207950212,
+        "invalid_loss": 0.05182417357835038
+      },
+      "high": {
+        "calls": 12,
+        "low_bids": 6,
+        "high_bids": 26,
+        "invalid": 6,
+        "cutoffs": 0,
+        "regret": 0.22710996097928665,
+        "choice": 0.10713390743207127,
+        "within_raise": 0.061499245596869236,
+        "invalid_loss": 0.05847680795034615
+      },
+      "call": {
+        "calls": 50,
+        "low_bids": 0,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.0,
+        "choice": 0.0,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      },
+      "all": {
+        "calls": 92,
+        "low_bids": 16,
+        "high_bids": 33,
+        "invalid": 9,
+        "cutoffs": 0,
+        "regret": 0.269329660032556,
+        "choice": 0.17821281072569367,
+        "within_raise": 0.05434985546396348,
+        "invalid_loss": 0.03676699384289884
+      }
+    },
+    "L": {
+      "low": {
+        "calls": 0,
+        "low_bids": 46,
+        "high_bids": 4,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.24022711510156328,
+        "choice": 0.0,
+        "within_raise": 0.24022711510156328,
+        "invalid_loss": 0.0
+      },
+      "high": {
+        "calls": 11,
+        "low_bids": 16,
+        "high_bids": 18,
+        "invalid": 5,
+        "cutoffs": 0,
+        "regret": 0.18795659421462893,
+        "choice": 0.040504129358997644,
+        "within_raise": 0.09820739056928642,
+        "invalid_loss": 0.04924507428634488
+      },
+      "call": {
+        "calls": 50,
+        "low_bids": 0,
+        "high_bids": 0,
+        "invalid": 0,
+        "cutoffs": 0,
+        "regret": 0.0,
+        "choice": 0.0,
+        "within_raise": 0.0,
+        "invalid_loss": 0.0
+      },
+      "all": {
+        "calls": 61,
+        "low_bids": 62,
+        "high_bids": 22,
+        "invalid": 5,
+        "cutoffs": 0,
+        "regret": 0.14272790310539743,
+        "choice": 0.013501376452999215,
+        "within_raise": 0.11281150189028324,
+        "invalid_loss": 0.01641502476211496
+      }
+    }
+  },
+  "fitted_rank": {
+    "calls": 3,
+    "cost_gap": 1
+  },
+  "joint_positive": true,
+  "exploratory": true
+}

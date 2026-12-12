@@ -1,0 +1,92 @@
+{
+  "always_call": {
+    "correct": 72,
+    "sets": 0,
+    "calls": 144,
+    "value": 0.7151470476960637
+  },
+  "count_two": {
+    "correct": 133,
+    "sets": 25,
+    "calls": 73,
+    "value": 0.7990116361520103
+  },
+  "last_minus_one": {
+    "correct": 137,
+    "sets": 29,
+    "calls": 77,
+    "value": 0.8189177041761934
+  },
+  "earlier_plus_one": {
+    "correct": 125,
+    "sets": 21,
+    "calls": 87,
+    "value": 0.790406402504702
+  },
+  "legal_minus_one": {
+    "correct": 128,
+    "sets": 23,
+    "calls": 88,
+    "value": 0.7981700690145768
+  },
+  "guaranteed_raise": {
+    "correct": 72,
+    "sets": 0,
+    "calls": 144,
+    "value": 0.7151470476960637
+  },
+  "likely_raise": {
+    "correct": 72,
+    "sets": 0,
+    "calls": 14,
+    "value": 0.5071149736334651
+  },
+  "higher_prior_success": {
+    "correct": 72,
+    "sets": 0,
+    "calls": 144,
+    "value": 0.7151470476960637
+  },
+  "honest": {
+    "correct": 72,
+    "sets": 0,
+    "calls": 14,
+    "value": 0.5071149736334651
+  },
+  "probability": {
+    "correct": 72,
+    "sets": 0,
+    "calls": 144,
+    "value": 0.7151470476960637
+  },
+  "bayesian": {
+    "correct": 72,
+    "sets": 0,
+    "calls": 144,
+    "value": 0.7151470476960637
+  },
+  "skeptical": {
+    "correct": 72,
+    "sets": 0,
+    "calls": 144,
+    "value": 0.7151470476960637
+  },
+  "bluffer": {
+    "correct": 72,
+    "sets": 0,
+    "calls": 144,
+    "value": 0.7151470476960637
+  },
+  "bold": {
+    "correct": 72,
+    "sets": 0,
+    "calls": 144,
+    "value": 0.7151470476960637
+  },
+  "pressure": {
+    "correct": 72,
+    "sets": 0,
+    "calls": 144,
+    "value": 0.7151470476960637
+  }
+}

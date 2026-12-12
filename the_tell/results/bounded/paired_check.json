@@ -1,0 +1,63 @@
+{
+  "seconds": 160.101817262,
+  "run": {
+    "base": "5703cc202c340ac1bfcaa761345d5fd4cfc1d21c",
+    "adapter": "a6caf0e3cc9ee776bce0276215ee2293fa1cd9ba",
+    "weights": "bb3d6bd6bb3b6febfe67009cd3c5595b3a1b947d058de61a51ccaac4e5ae54d2",
+    "gpu": "NVIDIA H200",
+    "torch": "2.11.0+cu130",
+    "panel": "9deae2a1dbfc2302def587f51136e67e80b72f843587abfcb55608036f6a628b",
+    "inputs": "b1e4a7e1c3a5178d5371f6ae40f69b09d6a8ede8267249eb653310db8a76473c",
+    "seconds": {
+      "base-42": 83.137075742,
+      "trained-42": 45.43661453600001
+    },
+    "seeds": [
+      42
+    ],
+    "cap": 512,
+    "elapsed": 148.76499393699999
+  },
+  "halo_tree": "50a3eb712be4d28e5431c4fc139036b44741cfa8",
+  "matching_files": {
+    "base-42.jsonl": "22cb2d2765227d7c72c9909c1f2e85d8394418441a42feaa76c6dde143057518",
+    "trained-42.jsonl": "fe0193e7e5de49ab62e087af3ba4ceb8040e39748d5113d48c411458f6a0976c",
+    "answers.jsonl": "4f2262da7fa41b6cf45887d1d2b1ae70d9e6ddba7062da096b79cab2407766f4"
+  },
+  "point": {
+    "seed": 42,
+    "base": {
+      "correct": 0,
+      "rate": 0.0,
+      "legal": 0,
+      "cutoffs": 72,
+      "tokens": 512.0,
+      "calls": 0,
+      "correct_calls": 0,
+      "correct_raises": 0,
+      "both": 0,
+      "value": 0.0
+    },
+    "trained": {
+      "correct": 50,
+      "rate": 0.6944444444444444,
+      "legal": 72,
+      "cutoffs": 0,
+      "tokens": 205.66666666666666,
+      "calls": 58,
+      "correct_calls": 36,
+      "correct_raises": 14,
+      "both": 14,
+      "value": 0.5988249204871529
+    },
+    "common": 0,
+    "common_correct": [
+      0,
+      0
+    ],
+    "fallback_correct": [
+      36,
+      50
+    ]
+  }
+}

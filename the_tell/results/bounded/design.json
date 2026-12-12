@@ -1,0 +1,12 @@
+{
+  "panel": "9deae2a1dbfc2302def587f51136e67e80b72f843587abfcb55608036f6a628b",
+  "ordered_keys": "bc3e2d1cc9af2371444fad0da2ef6b8b8e6a6cdcec603d718c118b4c734064e8",
+  "positions": 72,
+  "pairs": 36,
+  "unique_hands": 72,
+  "excluded_keys": 11087,
+  "overlap": 0,
+  "history_within_one_edit": 0,
+  "distinct_final_bids": 13,
+  "min_margin": 0.038461538461538464
+}

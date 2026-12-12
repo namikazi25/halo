@@ -1,0 +1,42 @@
+{
+  "conditions": [
+    "stage1v2_eval",
+    "stage2v2_rlvr_eval",
+    "stage2_ep1_eval"
+  ],
+  "winning_counts": [
+    483,
+    489,
+    419
+  ],
+  "final_vs_stage1v2_eval": {
+    "positive": 90,
+    "negative": 84,
+    "ties": 576,
+    "paired_p": 0.7047680231195156,
+    "seed_ci95": [
+      -0.024000000000000004,
+      0.04133333333333333
+    ]
+  },
+  "final_vs_stage2_ep1_eval": {
+    "positive": 163,
+    "negative": 93,
+    "ties": 494,
+    "paired_p": 1.4386572715087744e-05,
+    "seed_ci95": [
+      0.04933333333333333,
+      0.13733333333333334
+    ]
+  },
+  "head_to_head": {
+    "played": 148,
+    "missing": [
+      33,
+      92
+    ],
+    "wins": 107,
+    "no_forfeit": 121,
+    "no_forfeit_wins": 80
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "panel": "9deae2a1dbfc2302def587f51136e67e80b72f843587abfcb55608036f6a628b",
+  "cap": 4096,
+  "points": [
+    {
+      "seed": 42,
+      "base": {
+        "correct": 11,
+        "rate": 0.1527777777777778,
+        "legal": 18,
+        "cutoffs": 54,
+        "tokens": 3696.7083333333335,
+        "calls": 11,
+        "correct_calls": 6,
+        "correct_raises": 5,
+        "both": 0,
+        "value": 0.14735269174644391
+      },
+      "trained": {
+        "correct": 50,
+        "rate": 0.6944444444444444,
+        "legal": 72,
+        "cutoffs": 0,
+        "tokens": 205.66666666666666,
+        "calls": 58,
+        "correct_calls": 36,
+        "correct_raises": 14,
+        "both": 14,
+        "value": 0.5988249204871529
+      },
+      "common": 18,
+      "common_correct": [
+        11,
+        11
+      ],
+      "fallback_correct": [
+        39,
+        50
+      ]
+    }
+  ],
+  "rules": {
+    "always_call": {
+      "correct": 36,
+      "rate": 0.5,
+      "legal": 72,
+      "cutoffs": 0,
+      "calls": 72,
+      "correct_calls": 36,
+      "correct_raises": 0,
+      "both": 0,
+      "value": 0.4419276339602367
+    },
+    "counting": {
+      "correct": 33,
+      "rate": 0.4583333333333333,
+      "legal": 72,
+      "cutoffs": 0,
+      "calls": 67,
+      "correct_calls": 32,
+      "correct_raises": 1,
+      "both": 1,
+      "value": 0.4298662867900861
+    }
+  },
+  "change": {
+    "mean": 0.5416666666666666,
+    "ci95": [
+      0.4444444444444444,
+      0.6388888888888888
+    ]
+  },
+  "vs_rules": {
+    "always_call": {
+      "mean": 0.19444444444444445,
+      "ci95": [
+        0.1111111111111111,
+        0.2777777777777778
+      ]
+    },
+    "counting": {
+      "mean": 0.2361111111111111,
+      "ci95": [
+        0.1388888888888889,
+        0.3472222222222222
+      ]
+    }
+  },
+  "fallback_change": {
+    "mean": 0.1527777777777778,
+    "ci95": [
+      0.041666666666666664,
+      0.2638888888888889
+    ]
+  },
+  "beats_base": true,
+  "beats_rules": true
+}

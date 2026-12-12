@@ -1,0 +1,295 @@
+{
+  "two": {
+    "correct": 133,
+    "complete": 25,
+    "mean_regret": 0.031579416193304045,
+    "errors": [
+      {
+        "block": 0,
+        "prompt_key": "6ecbf72a0642fd1f0dfc695f5c8fa6a32f1f24c21f91d1cc152da1c733a5ff51",
+        "regret": 0.07310704960835523
+      },
+      {
+        "block": 5,
+        "prompt_key": "1573c70a32496fe4d14d4af910dbaa25d6aeadbb6021a4f03557cdc126353088",
+        "regret": 0.6363636363636364
+      },
+      {
+        "block": 10,
+        "prompt_key": "22962625cfb695c262b4ee28b7288747f7857e7c4059acbfdf40478b74e9d046",
+        "regret": 0.6511627906976744
+      },
+      {
+        "block": 14,
+        "prompt_key": "c0cbc89c85886c9c0bdb580565a3002b84fcf2139f50abf7523c258f38aceaeb",
+        "regret": 0.17391304347826075
+      },
+      {
+        "block": 16,
+        "prompt_key": "aa599408bb03abd5d36bf3a70387ad53334ce257b8de706a352b17f2cdd542a3",
+        "regret": 0.7894736842105263
+      },
+      {
+        "block": 24,
+        "prompt_key": "82ea4171bc6958589d61573324ba3ec3b4f20072305681c1969d5cec56b0fb5d",
+        "regret": 0.7894736842105263
+      },
+      {
+        "block": 26,
+        "prompt_key": "834445e683d3be802ee69fd1146246f937c238030472a46e716db00cf56b0e5a",
+        "regret": 0.2616487455197133
+      },
+      {
+        "block": 29,
+        "prompt_key": "6597e06a7f86cd69873bd05caaaee733f0f07a94f2cfe2860be87c257e3b49ba",
+        "regret": 0.4543828264758499
+      },
+      {
+        "block": 30,
+        "prompt_key": "7de974615226bca75d3b0e4e24188ef54f40f93fb05abdc672bd36e8c67f0ebb",
+        "regret": 0.28691983122362874
+      },
+      {
+        "block": 33,
+        "prompt_key": "d033806d6d277a29789784425eac17e899d8b5ca8055827456efdd5686bc5938",
+        "regret": 0.37158469945355205
+      },
+      {
+        "block": 35,
+        "prompt_key": "10734421def2071a9d853b1bb334ea2bb067c927839e40ff67d9532451862cec",
+        "regret": 0.05940594059405935
+      }
+    ]
+  },
+  "last_minus_one": {
+    "correct": 137,
+    "complete": 29,
+    "mean_regret": 0.011673348169120967,
+    "errors": [
+      {
+        "block": 0,
+        "prompt_key": "6ecbf72a0642fd1f0dfc695f5c8fa6a32f1f24c21f91d1cc152da1c733a5ff51",
+        "regret": 0.07310704960835523
+      },
+      {
+        "block": 14,
+        "prompt_key": "c0cbc89c85886c9c0bdb580565a3002b84fcf2139f50abf7523c258f38aceaeb",
+        "regret": 0.17391304347826075
+      },
+      {
+        "block": 26,
+        "prompt_key": "834445e683d3be802ee69fd1146246f937c238030472a46e716db00cf56b0e5a",
+        "regret": 0.2616487455197133
+      },
+      {
+        "block": 29,
+        "prompt_key": "6597e06a7f86cd69873bd05caaaee733f0f07a94f2cfe2860be87c257e3b49ba",
+        "regret": 0.4543828264758499
+      },
+      {
+        "block": 30,
+        "prompt_key": "7de974615226bca75d3b0e4e24188ef54f40f93fb05abdc672bd36e8c67f0ebb",
+        "regret": 0.28691983122362874
+      },
+      {
+        "block": 33,
+        "prompt_key": "d033806d6d277a29789784425eac17e899d8b5ca8055827456efdd5686bc5938",
+        "regret": 0.37158469945355205
+      },
+      {
+        "block": 35,
+        "prompt_key": "10734421def2071a9d853b1bb334ea2bb067c927839e40ff67d9532451862cec",
+        "regret": 0.05940594059405935
+      }
+    ]
+  },
+  "earlier_plus_one": {
+    "correct": 125,
+    "complete": 21,
+    "mean_regret": 0.04018464984061237,
+    "errors": [
+      {
+        "block": 0,
+        "prompt_key": "6ecbf72a0642fd1f0dfc695f5c8fa6a32f1f24c21f91d1cc152da1c733a5ff51",
+        "regret": 0.07310704960835523
+      },
+      {
+        "block": 3,
+        "prompt_key": "96ae87aa5e2eddba73785f304c29eee95ee56c9581aa3733fad25713e284a860",
+        "regret": 0.41666666666666685
+      },
+      {
+        "block": 4,
+        "prompt_key": "bef392d19472363c558e9186a2e6bf7a7e34978e11689b669a6112f70497813f",
+        "regret": 0.41666666666666685
+      },
+      {
+        "block": 4,
+        "prompt_key": "a7a5a2c8045177ffd1743382e9adc9945e1913bc5ecd834e25fa8109682c9004",
+        "regret": 0.13178294573643412
+      },
+      {
+        "block": 7,
+        "prompt_key": "084e1a0893af57dda968dec660688b099a72d99f59e186ef0526c111ba9e3030",
+        "regret": 0.0714285714285714
+      },
+      {
+        "block": 7,
+        "prompt_key": "677c25c20a178114a9172c48f079341c9e9ff5c5178975cb0312f68f68a048ea",
+        "regret": 0.0714285714285714
+      },
+      {
+        "block": 10,
+        "prompt_key": "22962625cfb695c262b4ee28b7288747f7857e7c4059acbfdf40478b74e9d046",
+        "regret": 0.6511627906976744
+      },
+      {
+        "block": 12,
+        "prompt_key": "fca12071e657faeb10391e054fa7e32722242425ad9cf6001b76706aac210cbc",
+        "regret": 0.41666666666666685
+      },
+      {
+        "block": 12,
+        "prompt_key": "aabc8106674d8679d195f58ea3f5139c37c46aca3d087fda59cd15683bbccdc9",
+        "regret": 0.41666666666666685
+      },
+      {
+        "block": 14,
+        "prompt_key": "c0cbc89c85886c9c0bdb580565a3002b84fcf2139f50abf7523c258f38aceaeb",
+        "regret": 0.17391304347826075
+      },
+      {
+        "block": 21,
+        "prompt_key": "8343e870f090cb1ea0ad110454f85fe1ab315feb52d00800c072d8a2ac9e0a34",
+        "regret": 0.41666666666666685
+      },
+      {
+        "block": 26,
+        "prompt_key": "834445e683d3be802ee69fd1146246f937c238030472a46e716db00cf56b0e5a",
+        "regret": 0.2616487455197133
+      },
+      {
+        "block": 27,
+        "prompt_key": "28198a09535b0448b24d6ccf96b4a218fa5ac85fbddf8b302265c5044b490a74",
+        "regret": 0.41666666666666685
+      },
+      {
+        "block": 27,
+        "prompt_key": "66116bbd03ce8c8a559b3a76f71c35cf5f28f958acc9f026b0d9730e85205beb",
+        "regret": 0.41666666666666685
+      },
+      {
+        "block": 29,
+        "prompt_key": "6597e06a7f86cd69873bd05caaaee733f0f07a94f2cfe2860be87c257e3b49ba",
+        "regret": 0.4543828264758499
+      },
+      {
+        "block": 30,
+        "prompt_key": "7de974615226bca75d3b0e4e24188ef54f40f93fb05abdc672bd36e8c67f0ebb",
+        "regret": 0.28691983122362874
+      },
+      {
+        "block": 33,
+        "prompt_key": "d033806d6d277a29789784425eac17e899d8b5ca8055827456efdd5686bc5938",
+        "regret": 0.37158469945355205
+      },
+      {
+        "block": 34,
+        "prompt_key": "77d621a782917b3375bd16bd740ecca87b20cdd6e8bb1e94029ee738dccf8498",
+        "regret": 0.26315789473684215
+      },
+      {
+        "block": 35,
+        "prompt_key": "10734421def2071a9d853b1bb334ea2bb067c927839e40ff67d9532451862cec",
+        "regret": 0.05940594059405935
+      }
+    ]
+  },
+  "minimum_legal_minus_one": {
+    "correct": 128,
+    "complete": 23,
+    "mean_regret": 0.03242098333073756,
+    "errors": [
+      {
+        "block": 0,
+        "prompt_key": "6ecbf72a0642fd1f0dfc695f5c8fa6a32f1f24c21f91d1cc152da1c733a5ff51",
+        "regret": 0.07310704960835523
+      },
+      {
+        "block": 3,
+        "prompt_key": "96ae87aa5e2eddba73785f304c29eee95ee56c9581aa3733fad25713e284a860",
+        "regret": 0.41666666666666685
+      },
+      {
+        "block": 4,
+        "prompt_key": "bef392d19472363c558e9186a2e6bf7a7e34978e11689b669a6112f70497813f",
+        "regret": 0.41666666666666685
+      },
+      {
+        "block": 4,
+        "prompt_key": "a7a5a2c8045177ffd1743382e9adc9945e1913bc5ecd834e25fa8109682c9004",
+        "regret": 0.13178294573643412
+      },
+      {
+        "block": 12,
+        "prompt_key": "fca12071e657faeb10391e054fa7e32722242425ad9cf6001b76706aac210cbc",
+        "regret": 0.41666666666666685
+      },
+      {
+        "block": 12,
+        "prompt_key": "aabc8106674d8679d195f58ea3f5139c37c46aca3d087fda59cd15683bbccdc9",
+        "regret": 0.41666666666666685
+      },
+      {
+        "block": 14,
+        "prompt_key": "c0cbc89c85886c9c0bdb580565a3002b84fcf2139f50abf7523c258f38aceaeb",
+        "regret": 0.17391304347826075
+      },
+      {
+        "block": 17,
+        "prompt_key": "616122a309cf4d8c8f03d84690b53135b3f1116d905b3868148b95742ca45b12",
+        "regret": 0.13043478260869557
+      },
+      {
+        "block": 21,
+        "prompt_key": "8343e870f090cb1ea0ad110454f85fe1ab315feb52d00800c072d8a2ac9e0a34",
+        "regret": 0.41666666666666685
+      },
+      {
+        "block": 26,
+        "prompt_key": "834445e683d3be802ee69fd1146246f937c238030472a46e716db00cf56b0e5a",
+        "regret": 0.2616487455197133
+      },
+      {
+        "block": 27,
+        "prompt_key": "28198a09535b0448b24d6ccf96b4a218fa5ac85fbddf8b302265c5044b490a74",
+        "regret": 0.41666666666666685
+      },
+      {
+        "block": 27,
+        "prompt_key": "66116bbd03ce8c8a559b3a76f71c35cf5f28f958acc9f026b0d9730e85205beb",
+        "regret": 0.41666666666666685
+      },
+      {
+        "block": 30,
+        "prompt_key": "7de974615226bca75d3b0e4e24188ef54f40f93fb05abdc672bd36e8c67f0ebb",
+        "regret": 0.28691983122362874
+      },
+      {
+        "block": 33,
+        "prompt_key": "d033806d6d277a29789784425eac17e899d8b5ca8055827456efdd5686bc5938",
+        "regret": 0.37158469945355205
+      },
+      {
+        "block": 34,
+        "prompt_key": "77d621a782917b3375bd16bd740ecca87b20cdd6e8bb1e94029ee738dccf8498",
+        "regret": 0.26315789473684215
+      },
+      {
+        "block": 35,
+        "prompt_key": "10734421def2071a9d853b1bb334ea2bb067c927839e40ff67d9532451862cec",
+        "regret": 0.05940594059405935
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "dataset": "namikazii25/the-tell-stage1v2-stage2v2-datasets",
+  "revision": "adde041b87af8967ba72dbdb4e3ae524ed1858ff",
+  "files": {
+    "stage1v2_solver_sft/stage1v2_solver_sft_meta.jsonl": {
+      "sha256": "0a2f3f96b18ea2399860c9a833c4d09c51172c71b0a62627a64d531410279fe1",
+      "rows": 8000,
+      "distinct_prompts": 0,
+      "test_overlap": 0
+    },
+    "stage1v2_solver_sft/stage1v2_solver_sft_train.jsonl": {
+      "sha256": "229a2913e97784ad50fd52a027b101cfd6efd59f04fe0013e59d8de0b05c04ab",
+      "rows": 7600,
+      "distinct_prompts": 4372,
+      "test_overlap": 0
+    },
+    "stage1v2_solver_sft/stage1v2_solver_sft_val.jsonl": {
+      "sha256": "be6e2bd6532c4deb3ad1307183652a0f6c7ad8bea9f430faadd62d93eb5324dc",
+      "rows": 400,
+      "distinct_prompts": 377,
+      "test_overlap": 0
+    },
+    "stage2v2_rlvr/raw_shards/shard_000.jsonl": {
+      "sha256": "2ee2e673b2d054f729c848f70d4b84b451a8019ae552a0dfed76a0a216b572b1",
+      "rows": 100,
+      "distinct_prompts": 99,
+      "test_overlap": 0
+    },
+    "stage2v2_rlvr/raw_shards/shard_001.jsonl": {
+      "sha256": "e0a8916f03ca310ad7dd50125e833c16e828037790b30f22b53d8780aca67139",
+      "rows": 100,
+      "distinct_prompts": 98,
+      "test_overlap": 0
+    },
+    "stage2v2_rlvr/raw_shards/shard_002.jsonl": {
+      "sha256": "50c38a4619686ec3448b375e1ff206af346d7bcb3ff91f474a9174c3e07a452a",
+      "rows": 100,
+      "distinct_prompts": 98,
+      "test_overlap": 0
+    },
+    "stage2v2_rlvr/raw_shards/shard_003.jsonl": {
+      "sha256": "330ea401494db850d9d70a4fe294c3a24fac529f2f79bebb5408e5ee36f3096d",
+      "rows": 100,
+      "distinct_prompts": 99,
+      "test_overlap": 0
+    },
+    "stage2v2_rlvr/raw_shards/shard_004.jsonl": {
+      "sha256": "1db78fa3622e6c65914d986a4094387bec0f5ecdad76afcb915a995203bf53c8",
+      "rows": 100,
+      "distinct_prompts": 97,
+      "test_overlap": 0
+    },
+    "stage2v2_rlvr/raw_shards/shard_005.jsonl": {
+      "sha256": "9a56865892d156b07faa78071308c78b87b9e47320fff74f44101f272632fdf4",
+      "rows": 100,
+      "distinct_prompts": 100,
+      "test_overlap": 0
+    },
+    "stage2v2_rlvr/raw_shards/shard_006.jsonl": {
+      "sha256": "8698ca873f49e47121f9a13b235d1d95437e5bb0b1c0380cb6a88cf6138d985b",
+      "rows": 100,
+      "distinct_prompts": 100,
+      "test_overlap": 0
+    },
+    "stage2v2_rlvr/raw_shards/shard_007.jsonl": {
+      "sha256": "fa1f05ab4e37ca8dd5bd08f201e5f6e5f60f8ed1c6a9b965d430b2cce6349e01",
+      "rows": 100,
+      "distinct_prompts": 100,
+      "test_overlap": 0
+    },
+    "stage2v2_rlvr/raw_shards/shard_008.jsonl": {
+      "sha256": "0a790b2f9a2033db2c34214259438d2435988d96b0217adf5d2976e691a3de9e",
+      "rows": 100,
+      "distinct_prompts": 99,
+      "test_overlap": 0
+    },
+    "stage2v2_rlvr/raw_shards/shard_009.jsonl": {
+      "sha256": "f328bb5eab793bd70b670fa911de86745398c24b927def900588bf289d455891",
+      "rows": 100,
+      "distinct_prompts": 99,
+      "test_overlap": 0
+    },
+    "stage2v2_rlvr/stage2v2_rlvr_grpo_train.jsonl": {
+      "sha256": "57cbc315f1685fbd77533e47cd9031f0346c1db2a124b00566601cb1aeff0836",
+      "rows": 645,
+      "distinct_prompts": 590,
+      "test_overlap": 0
+    },
+    "stage2v2_rlvr/stage2v2_rlvr_grpo_val.jsonl": {
+      "sha256": "41cffba070e95c501c56a8c3d6d7fab653bb083f4a69a4f00eb53a54c9cbf52f",
+      "rows": 33,
+      "distinct_prompts": 33,
+      "test_overlap": 0
+    }
+  },
+  "adapter": "namikazii25/inkling2-mini-the-tell-stage2v2-rlvr",
+  "adapter_revision": "a6caf0e3cc9ee776bce0276215ee2293fa1cd9ba",
+  "adapter_sha256": "bb3d6bd6bb3b6febfe67009cd3c5595b3a1b947d058de61a51ccaac4e5ae54d2"
+}

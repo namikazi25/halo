@@ -1,0 +1,170 @@
+{
+  "panel": "9deae2a1dbfc2302def587f51136e67e80b72f843587abfcb55608036f6a628b",
+  "cap": 512,
+  "points": [
+    {
+      "seed": 42,
+      "base": {
+        "correct": 0,
+        "rate": 0.0,
+        "legal": 0,
+        "cutoffs": 72,
+        "tokens": 512.0,
+        "calls": 0,
+        "correct_calls": 0,
+        "correct_raises": 0,
+        "both": 0,
+        "value": 0.0
+      },
+      "trained": {
+        "correct": 50,
+        "rate": 0.6944444444444444,
+        "legal": 72,
+        "cutoffs": 0,
+        "tokens": 205.66666666666666,
+        "calls": 58,
+        "correct_calls": 36,
+        "correct_raises": 14,
+        "both": 14,
+        "value": 0.5988249204871529
+      },
+      "common": 0,
+      "common_correct": [
+        0,
+        0
+      ],
+      "fallback_correct": [
+        36,
+        50
+      ]
+    },
+    {
+      "seed": 43,
+      "base": {
+        "correct": 0,
+        "rate": 0.0,
+        "legal": 0,
+        "cutoffs": 72,
+        "tokens": 512.0,
+        "calls": 0,
+        "correct_calls": 0,
+        "correct_raises": 0,
+        "both": 0,
+        "value": 0.0
+      },
+      "trained": {
+        "correct": 50,
+        "rate": 0.6944444444444444,
+        "legal": 72,
+        "cutoffs": 0,
+        "tokens": 205.66666666666666,
+        "calls": 58,
+        "correct_calls": 36,
+        "correct_raises": 14,
+        "both": 14,
+        "value": 0.5988249204871529
+      },
+      "common": 0,
+      "common_correct": [
+        0,
+        0
+      ],
+      "fallback_correct": [
+        36,
+        50
+      ]
+    },
+    {
+      "seed": 44,
+      "base": {
+        "correct": 0,
+        "rate": 0.0,
+        "legal": 0,
+        "cutoffs": 72,
+        "tokens": 512.0,
+        "calls": 0,
+        "correct_calls": 0,
+        "correct_raises": 0,
+        "both": 0,
+        "value": 0.0
+      },
+      "trained": {
+        "correct": 50,
+        "rate": 0.6944444444444444,
+        "legal": 72,
+        "cutoffs": 0,
+        "tokens": 205.66666666666666,
+        "calls": 58,
+        "correct_calls": 36,
+        "correct_raises": 14,
+        "both": 14,
+        "value": 0.5988249204871529
+      },
+      "common": 0,
+      "common_correct": [
+        0,
+        0
+      ],
+      "fallback_correct": [
+        36,
+        50
+      ]
+    }
+  ],
+  "rules": {
+    "always_call": {
+      "correct": 36,
+      "rate": 0.5,
+      "legal": 72,
+      "cutoffs": 0,
+      "calls": 72,
+      "correct_calls": 36,
+      "correct_raises": 0,
+      "both": 0,
+      "value": 0.4419276339602367
+    },
+    "counting": {
+      "correct": 33,
+      "rate": 0.4583333333333333,
+      "legal": 72,
+      "cutoffs": 0,
+      "calls": 67,
+      "correct_calls": 32,
+      "correct_raises": 1,
+      "both": 1,
+      "value": 0.4298662867900861
+    }
+  },
+  "change": {
+    "mean": 0.6944444444444444,
+    "ci95": [
+      0.6111111111111112,
+      0.7777777777777778
+    ]
+  },
+  "vs_rules": {
+    "always_call": {
+      "mean": 0.19444444444444445,
+      "ci95": [
+        0.1111111111111111,
+        0.2777777777777778
+      ]
+    },
+    "counting": {
+      "mean": 0.2361111111111111,
+      "ci95": [
+        0.1388888888888889,
+        0.3472222222222222
+      ]
+    }
+  },
+  "fallback_change": {
+    "mean": 0.19444444444444445,
+    "ci95": [
+      0.1111111111111111,
+      0.2777777777777778
+    ]
+  },
+  "beats_base": true,
+  "beats_rules": true
+}

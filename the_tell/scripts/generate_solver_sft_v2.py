@@ -23,8 +23,11 @@ import json
 import os
 import random
 import statistics
+import sys
 import time
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from tell.bots import legal_bids, make_bot
 from tell.ev import (
@@ -382,7 +385,7 @@ def main():
     p.add_argument(
         "--out-dir",
         type=Path,
-        default=Path("/Users/tvs/Documents/the-tell/runs/halo_dataset_stage1v2_solver_sft"),
+        default=Path("data/stage1v2_sft"),
     )
     args = p.parse_args()
 

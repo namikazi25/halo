@@ -1,0 +1,127 @@
+{
+  "base": {
+    "n": 144,
+    "complete": 0,
+    "correct": 3,
+    "illegal": 130,
+    "cutoffs": 130,
+    "mean_tokens": 3955.5833333333335,
+    "regret": 0.7760149154708116,
+    "exceptions_correct": 0,
+    "rule_hits_lost": 134,
+    "groups": [
+      {
+        "n": 48,
+        "complete": 0,
+        "correct": 0,
+        "illegal": 45,
+        "cutoffs": 45,
+        "mean_tokens": 3968.7083333333335,
+        "regret": 0.7940176801682063,
+        "exceptions_correct": 0,
+        "rule_hits_lost": 45
+      },
+      {
+        "n": 48,
+        "complete": 0,
+        "correct": 2,
+        "illegal": 43,
+        "cutoffs": 43,
+        "mean_tokens": 3986.0208333333335,
+        "regret": 0.7794745405272444,
+        "exceptions_correct": 0,
+        "rule_hits_lost": 46
+      },
+      {
+        "n": 48,
+        "complete": 0,
+        "correct": 1,
+        "illegal": 42,
+        "cutoffs": 42,
+        "mean_tokens": 3912.0208333333335,
+        "regret": 0.7545525257169837,
+        "exceptions_correct": 0,
+        "rule_hits_lost": 43
+      }
+    ],
+    "pair_switches_correct": 0
+  },
+  "trained": {
+    "n": 144,
+    "complete": 0,
+    "correct": 74,
+    "illegal": 4,
+    "cutoffs": 0,
+    "mean_tokens": 216.97916666666666,
+    "regret": 0.13365580944956845,
+    "exceptions_correct": 3,
+    "rule_hits_lost": 66,
+    "groups": [
+      {
+        "n": 48,
+        "complete": 0,
+        "correct": 25,
+        "illegal": 1,
+        "cutoffs": 0,
+        "mean_tokens": 212.625,
+        "regret": 0.1423086027547765,
+        "exceptions_correct": 1,
+        "rule_hits_lost": 21
+      },
+      {
+        "n": 48,
+        "complete": 0,
+        "correct": 24,
+        "illegal": 0,
+        "cutoffs": 0,
+        "mean_tokens": 222.0625,
+        "regret": 0.11612302472903253,
+        "exceptions_correct": 0,
+        "rule_hits_lost": 24
+      },
+      {
+        "n": 48,
+        "complete": 0,
+        "correct": 25,
+        "illegal": 3,
+        "cutoffs": 0,
+        "mean_tokens": 216.25,
+        "regret": 0.14253580086489634,
+        "exceptions_correct": 2,
+        "rule_hits_lost": 21
+      }
+    ],
+    "pair_switches_correct": 5
+  },
+  "change": {
+    "complete": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "improved": 0,
+    "regressed": 0,
+    "exact_p": 1.0,
+    "passes": false,
+    "both_legal_blocks": 0,
+    "both_legal_change": null,
+    "regret": {
+      "mean": -0.6423591060212429,
+      "ci95": [
+        -0.7036939598226479,
+        -0.5789327368703457
+      ]
+    },
+    "accuracy": {
+      "mean": 0.4930555555555556,
+      "ci95": [
+        0.4444444444444444,
+        0.5347222222222222
+      ]
+    }
+  },
+  "panel": "80cc86c3e361d830a87919a611791fe8cd608a1cd8b16cac6edd182844205820",
+  "order": "ba5be78718d476fcfdaaf333d55e5d6f21101aaab23f5b64a100eac3bde09ebc"
+}

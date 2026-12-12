@@ -1,0 +1,38 @@
+{
+  "seconds": 456.602432245,
+  "run": {
+    "base": "5703cc202c340ac1bfcaa761345d5fd4cfc1d21c",
+    "adapter": "a6caf0e3cc9ee776bce0276215ee2293fa1cd9ba",
+    "weights": "bb3d6bd6bb3b6febfe67009cd3c5595b3a1b947d058de61a51ccaac4e5ae54d2",
+    "gpu": "NVIDIA H200",
+    "torch": "2.11.0+cu130",
+    "panel": "9deae2a1dbfc2302def587f51136e67e80b72f843587abfcb55608036f6a628b",
+    "inputs": "b1e4a7e1c3a5178d5371f6ae40f69b09d6a8ede8267249eb653310db8a76473c",
+    "seconds": {
+      "base-42": 91.27903099,
+      "base-43": 93.48550328800002,
+      "base-44": 93.07251191299997,
+      "trained-42": 48.13493434100002,
+      "trained-43": 48.89297911099999,
+      "trained-44": 47.998152707999964
+    },
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "cap": 512,
+    "elapsed": 444.499224444
+  },
+  "halo_tree": "50a3eb712be4d28e5431c4fc139036b44741cfa8",
+  "matching_files": {
+    "base-42.jsonl": "22cb2d2765227d7c72c9909c1f2e85d8394418441a42feaa76c6dde143057518",
+    "base-43.jsonl": "19ec7be3e0e72331b5d294a19174136d27d0458d851c0d7f44b88781f9907f20",
+    "base-44.jsonl": "07a2705e9b10639e903d87e2daeee0d20a769f7a6c5c44982c2b671ed36dbf2e",
+    "trained-42.jsonl": "fe0193e7e5de49ab62e087af3ba4ceb8040e39748d5113d48c411458f6a0976c",
+    "trained-43.jsonl": "a5a47a43745c8df70527930f56b02dffc6b29a24e5e2d7c6fc34b30a12c92fa0",
+    "trained-44.jsonl": "1703d8d780e30038321605dcab265ea22712bca28a618c39d494cce425ce41da",
+    "answers.jsonl": "fa96d58190612ed5991625572c90ca12bfc067f2532f4be26dd99785279cb4ab",
+    "summary.json": "d8e2beadd3b971fe29807e00ce86a601a424fb69098c967c0b6c93beaa237327"
+  }
+}

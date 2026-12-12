@@ -1,0 +1,17 @@
+{
+  "base": "thinkingmachines/Inkling-2-Mini",
+  "base_rev": "5703cc202c340ac1bfcaa761345d5fd4cfc1d21c",
+  "adapter": "namikazii25/inkling2-mini-the-tell-stage2v2-rlvr",
+  "adapter_rev": "a6caf0e3cc9ee776bce0276215ee2293fa1cd9ba",
+  "adapter_sha": "bb3d6bd6bb3b6febfe67009cd3c5595b3a1b947d058de61a51ccaac4e5ae54d2",
+  "torch": "2.11.0+cu130",
+  "gpu": "NVIDIA H200",
+  "cap": 4096,
+  "seed": 42,
+  "panel": "80cc86c3e361d830a87919a611791fe8cd608a1cd8b16cac6edd182844205820",
+  "timings": {
+    "base": 1148.051066185,
+    "trained": 51.24196937800002
+  },
+  "seconds": 1226.043812905
+}

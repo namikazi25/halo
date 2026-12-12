@@ -1,0 +1,24 @@
+{
+  "base": "5703cc202c340ac1bfcaa761345d5fd4cfc1d21c",
+  "adapter": "a6caf0e3cc9ee776bce0276215ee2293fa1cd9ba",
+  "weights": "bb3d6bd6bb3b6febfe67009cd3c5595b3a1b947d058de61a51ccaac4e5ae54d2",
+  "gpu": "NVIDIA H200",
+  "torch": "2.11.0+cu130",
+  "panel": "9deae2a1dbfc2302def587f51136e67e80b72f843587abfcb55608036f6a628b",
+  "inputs": "b1e4a7e1c3a5178d5371f6ae40f69b09d6a8ede8267249eb653310db8a76473c",
+  "seconds": {
+    "base-42": 80.796768879,
+    "base-43": 78.419767491,
+    "base-44": 78.44533639,
+    "trained-42": 42.04136336299996,
+    "trained-43": 42.253639889,
+    "trained-44": 42.07916111099996
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "cap": 512,
+  "elapsed": 385.940607586
+}

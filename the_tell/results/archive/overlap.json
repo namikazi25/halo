@@ -1,0 +1,56 @@
+{
+  "source_files": 15,
+  "distinct_source_prompts": 5216,
+  "sft_train_val_shared": 222,
+  "rl_train_val_shared": 6,
+  "ordered_sft_deal_repeats": 7,
+  "base": {
+    "wins": 59,
+    "cut": 36,
+    "forfeit": 36,
+    "decisions": 216,
+    "distinct": 84,
+    "sft_train_distinct": 36,
+    "games_with_sft_train": 117,
+    "games_with_any_train": 118
+  },
+  "champion": {
+    "wins": 99,
+    "cut": 0,
+    "forfeit": 4,
+    "decisions": 385,
+    "distinct": 171,
+    "sft_train_distinct": 38,
+    "games_with_sft_train": 121,
+    "games_with_any_train": 121
+  },
+  "completed_both": {
+    "n": 114,
+    "base_wins": 59,
+    "trained_wins": 84
+  },
+  "base_timeout_pairs": {
+    "n": 36,
+    "base_wins": 0,
+    "trained_wins": 15
+  },
+  "no_train_exact_both": {
+    "n": 29,
+    "base_wins": 8,
+    "trained_wins": 23
+  },
+  "history": {
+    "n": 144,
+    "source_matches": 0,
+    "near_histories": 0,
+    "witness_matches": 0,
+    "original_game_prompt_matches": 0
+  },
+  "bounded": {
+    "n": 72,
+    "source_matches": 0,
+    "near_histories": 0,
+    "witness_matches": 0,
+    "original_game_prompt_matches": 0
+  }
+}

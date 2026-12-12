@@ -21,6 +21,7 @@ from pathlib import Path
 
 import modal
 
+PROJECT = Path(__file__).resolve().parents[1]
 APP_NAME = "the-tell-stage2v2-rlvr-train"
 IMAGE = (
     modal.Image.from_registry("public.ecr.aws/whitecircle/halo:hopper-1.3.0")
@@ -29,19 +30,19 @@ IMAGE = (
         "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True",
     })
     .add_local_file(
-        "/Users/tvs/Documents/the-tell/halo-private/the_tell/configs/inkling2-mini-stage2v2-rlvr-grpo.yaml",
+        str(PROJECT / "configs/inkling2-mini-stage2v2-rlvr-grpo.yaml"),
         remote_path="/data/configs/inkling2-mini-stage2v2-rlvr-grpo.yaml",
     )
     .add_local_file(
-        "/Users/tvs/Documents/the-tell/scripts/stack_halo_lora_adapters.py",
+        str(PROJECT / "scripts/stack_halo_lora_adapters.py"),
         remote_path="/data/scripts/stack_halo_lora_adapters.py",
     )
     .add_local_file(
-        "/Users/tvs/Documents/the-tell/halo-private/the_tell/scripts/eval_hf.py",
+        str(PROJECT / "scripts/eval_hf.py"),
         remote_path="/data/scripts/eval_hf.py",
     )
     .add_local_dir(
-        "/Users/tvs/Documents/the-tell/halo-private/the_tell/tell",
+        str(PROJECT / "tell"),
         remote_path="/data/tell",
     )
 )

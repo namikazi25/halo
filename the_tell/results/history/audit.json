@@ -1,0 +1,50 @@
+{
+  "blocks": 36,
+  "positions": 144,
+  "unique_hands": 72,
+  "distinct_histories": 72,
+  "excluded_prompts": 10793,
+  "excluded_unordered_deals": 6716,
+  "training_sources": 9000,
+  "exact_overlap": 0,
+  "history_edit_distance_at_most_one": 0,
+  "min_abs_gap": 0.03382663847780132,
+  "final_bids": {
+    "BID 3 4": 5,
+    "BID 3 2": 4,
+    "BID 4 3": 3,
+    "BID 3 5": 2,
+    "BID 3 3": 5,
+    "BID 4 2": 2,
+    "BID 4 6": 2,
+    "BID 3 6": 4,
+    "BID 3 1": 4,
+    "BID 4 5": 1,
+    "BID 4 1": 4
+  },
+  "count_thresholds": {
+    "1": {
+      "correct": 109,
+      "complete": 10
+    },
+    "2": {
+      "correct": 133,
+      "complete": 25
+    },
+    "3": {
+      "correct": 110,
+      "complete": 16
+    },
+    "4": {
+      "correct": 77,
+      "complete": 2
+    },
+    "5": {
+      "correct": 72,
+      "complete": 0
+    }
+  },
+  "panel_sha256": "80cc86c3e361d830a87919a611791fe8cd608a1cd8b16cac6edd182844205820",
+  "candidate_positions": 52875,
+  "eligible_combinations": 199
+}

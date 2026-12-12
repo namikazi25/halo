@@ -1,24 +1,6 @@
-"""Generate Stage 2v2 Verifier-Scored On-Policy RLVR (GRPO) rollouts from Stage 1v2 on Modal H200.
+"""Generate solver-scored on-policy training data from Stage 1v2 on Modal.
 
-Key upgrades over Stage 2 Ep1:
-  1. Plays REAL full games with Stage 1v2 against a balanced 5-archetype training league
-     weighted toward Stage 1v2's measured gaps (`bayesian` +18pp, `honest` +20pp):
-       - 40% bayesian, 25% honest, 15% probability, 15% bold, 5% pressure
-     (`Base`, `skeptical`, and `bluffer` remain 100% strictly unseen!)
-  2. Harvests Stage 1v2's OWN ply >= 1 decision states (where multi-turn exposure bias occurs).
-  3. Branches G=8 on-policy completions (T=1.2, max_new_tokens=512) and scores EVERY move with
-     our ZERO-VARIANCE EXACT 5-ARCHETYPE POMDP VERIFIER (`tell.ev.score_moves_marginalized` with
-     `continuation="exact"`, illegal=-1.0) — ~10s on CPU, zero rollout variance, 100% aligned with
-     Stage 1v2's Bayesian reasoning!
-
-Runtime: ~5-6 minutes per 100-position shard (~$0.40/shard).
-
-Usage:
-  # 5-minute 1-shard fuel check:
-  modal run scripts/modal_generate_stage2v2_rlvr.py --start-shard 0 --num-shards 1
-
-  # Full 10-shard sweep (1,000 positions x 8 = 8,000 completions, ~12 min across 5 H200s):
-  modal run --detach scripts/modal_generate_stage2v2_rlvr.py --start-shard 0 --num-shards 10
+Use --start-shard 0 --num-shards 10 for the original 1,000 positions.
 """
 from __future__ import annotations
 
@@ -32,6 +14,7 @@ from pathlib import Path
 
 import modal
 
+PROJECT = Path(__file__).resolve().parents[1]
 APP_NAME = "the-tell-stage2v2-rlvr"
 IMAGE = (
     modal.Image.from_registry("public.ecr.aws/whitecircle/halo:hopper-1.3.0")
@@ -40,11 +23,11 @@ IMAGE = (
         "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True",
     })
     .add_local_dir(
-        "/Users/tvs/Documents/the-tell/halo-private/the_tell/tell",
+        str(PROJECT / "tell"),
         remote_path="/app/tell",
     )
     .add_local_file(
-        "/Users/tvs/Documents/the-tell/halo-private/the_tell/scripts/eval_hf.py",
+        str(PROJECT / "scripts/eval_hf.py"),
         remote_path="/app/eval_hf.py",
     )
 )
