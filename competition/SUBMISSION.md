@@ -4,7 +4,7 @@
 
 White Circle Halo Competition · `ft-inkling` · `thinkingmachines/Inkling-2-Mini` · Modal
 
-Team lead @namikazi25 · [Play the opening hand](https://huggingface.co/spaces/namikazii25/the-tell) · Public branch [`work`](https://github.com/namikazi25/halo/tree/work)
+Team lead @namikazi25 · [Play the opening hand](https://huggingface.co/spaces/namikazii25/the-tell) · [X thread](https://x.com/mirnafisshopnil/status/2131935162145689763) · Public branch [`work`](https://github.com/namikazi25/halo/tree/work)
 
 ## What changed and why
 

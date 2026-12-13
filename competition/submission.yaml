@@ -59,7 +59,7 @@ finetune:
   - 'modal: thinkingmachines/Inkling-2-Mini (Stage 1v2 on-policy rollouts scored by exact CPU POMDP solver in the_tell/tell/ev.py)'
   eval_command: python the_tell/scripts/eval_bounded.py
   eval_data: the_tell/data/bounded.jsonl (72 decisions). Separate history test in the_tell/data/history.jsonl.
-  post: https://x.com/mirnafisshopnil/status/2130772267294433735
+  post: https://x.com/mirnafisshopnil/status/2131935162145689763
 partner:
   used: Modal H200s ran both Halo stages, sampling, evaluation and internal interventions. The bounded test, its longer diagnostic
     and two fresh reproductions each used one H200.
@@ -110,7 +110,7 @@ notes: The original Stage 2v2 training job took about 78 minutes. This excludes 
   Use eval_bounded.py --long for that diagnostic. The 512-token cap comes from training rollout generation. The paired 95% interval
   over pairs versus always challenging is +11.1 to +27.8 percentage points. The training runner requires the supervised adapter, rollout
   shards, Modal volumes and upload credentials. See the_tell/README.md before retraining. The submitted evaluator scores both models
-  with unchanged Halo 1.3.0. The linked X post describes the earlier game experiment. The Space and this manifest give the corrected interpretation.
+  with unchanged Halo 1.3.0.
 limitations: A time-limited task. No Base answers completed at 512 tokens. The three runs are technical repeats. Both models scored
   0/36 on the earlier strategy test. The original 59/150 versus 99/150 game wins include supervised prompts in 121 trained-player
   games. The probe used recorded reasoning lengths. After calibration, 16 of 19 random steering directions matched or exceeded the fitted effect in magnitude. Only 10 passed calibration, so this comparison is exploratory. One model family, one training run, five fixed opponent policies.
